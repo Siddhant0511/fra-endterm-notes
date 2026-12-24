@@ -2659,135 +2659,400 @@ Bank’s main emissions = <strong>Scope 3, financed</strong>.</p>
 <li><strong>Check that the question can be answered at all.</strong> Some practice questions have “equal” or “cannot be determined” as the right answer.</li>
 </ol>
 <p><strong>Mistakes that cost the most:</strong> variance used as σ. Including the first day’s return in a cumulative return. ES divided by total days. Averaging PCRs without weights. Reporting provision stock as the P&amp;L charge. Giving LGD when recovery was asked. Forgetting the risk weight when working back from capital. Calling MOB 1 the month of acquisition.</p>
-</section><section id="pq" class="ch"><h1>Practice paper, solved</h1>
-<p>All 25 questions from your professor’s paper of 12 December. <strong>Try each one before opening it.</strong> Reading a solution feels like learning, but usually is not. The answers are mine, not an official key; I checked every number.</p>
-<details class="q" id="q1"><summary><b>Q1</b><span>Can σ of Stock A be found from covariance 48, correlation 1, variance of B 64?</span></summary><div class="a">
-<p><strong>Yes.</strong> Correlation links covariance and the two standard deviations.</p>
+</section><section id="pq" class="ch"><h1>Practice paper, solved in depth</h1>
+<p>This section contains complete, step-by-step solutions to all 25 questions from your professor’s practice paper dated 12 December (<code>FRA_Practice_Questions.pdf</code>). Every solution is written out in full sentences with the underlying intuition, intermediate arithmetic, common exam traps, and interpretation so that you can revise directly from it or adapt the exact structure in the exam. <strong>Try each question yourself before expanding the solution.</strong> Reading a finished answer feels like learning, but recalling the first step on your own is what builds exam speed. Note that these answers are independently worked and cross-checked against the raw data, not an official university answer key.</p>
+
+<details class="q" id="q1"><summary><b>Q1</b><span>Can the standard deviation of Stock A be computed from covariance 48, correlation 1, variance of Stock B 64, and expected returns 90 and 40?</span></summary><div class="a">
+<p><strong>Yes, the standard deviation of Stock A can be computed from the information provided, and its value is 6.</strong> The two expected returns (90 for Stock A and 40 for Stock B) are distractors that are not needed for this calculation.</p>
+<p><strong>Rationale and formula.</strong> Correlation (ρ) is simply a standardized measure of covariance. It measures how closely two stocks move together after removing the effect of their individual volatilities (standard deviations). Because correlation directly links covariance to the two standard deviations, knowing any three of the four quantities—covariance, correlation, standard deviation of A, and standard deviation of B—allows us to solve uniquely for the fourth:</p>
 <div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi>ρ</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mi class="t" mathvariant="normal">Cov</mi><mrow><mo stretchy="true" form="prefix" lspace="0" rspace="0">(</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo stretchy="true" form="postfix" lspace="0" rspace="0">)</mo></mrow></mrow><mrow><msub><mi>σ</mi><mi>A</mi></msub><mo>×</mo><msub><mi>σ</mi><mi>B</mi></msub></mrow></mfrac></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Step 1.</strong> σ of B:</p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>σ</mi><mi>B</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>8</mn></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Step 2.</strong> Rearrange and substitute:</p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>σ</mi><mi>A</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mi class="t" mathvariant="normal">Cov</mi><mrow><mo stretchy="true" form="prefix" lspace="0" rspace="0">(</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo stretchy="true" form="postfix" lspace="0" rspace="0">)</mo></mrow></mrow><mrow><mi>ρ</mi><mo>×</mo><msub><mi>σ</mi><mi>B</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mn>48</mn><mrow><mn>1</mn><mo>×</mo><mn>8</mn></mrow></mfrac><mo>=</mo><mn>6</mn></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Answer: 6</strong> (variance 36). The expected returns (90 and 40) are not needed.</p>
+<p><strong>Step 1: Convert the variance of Stock B into its standard deviation.</strong> A very common exam mistake is plugging the variance directly into the denominator. The correlation formula uses standard deviation (σ), not variance (σ<sup>2</sup>). Since variance is the square of standard deviation, we take the positive square root of 64:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>σ</mi><mi>B</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msqrt><mrow><mi class="t" mathvariant="normal">Var</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow></msqrt><mo>=</mo><msqrt><mn>64</mn></msqrt><mo>=</mo><mn>8</mn></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Step 2: Rearrange the correlation formula to isolate Stock A’s standard deviation and substitute the given values.</strong> Because the correlation is 1 (neither zero nor missing), dividing by it is completely valid:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>σ</mi><mi>A</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mi class="t" mathvariant="normal">Cov</mi><mrow><mo stretchy="true" form="prefix" lspace="0" rspace="0">(</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo stretchy="true" form="postfix" lspace="0" rspace="0">)</mo></mrow></mrow><mrow><mi>ρ</mi><mo>×</mo><msub><mi>σ</mi><mi>B</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mn>48</mn><mrow><mn>1</mn><mo>×</mo><mn>8</mn></mrow></mfrac><mo>=</mo><mfrac><mn>48</mn><mn>8</mn></mfrac><mo>=</mo><mn>6</mn></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Verification and interpretation.</strong> Checking our result forward, Cov(A, B) ÷ (σ<sub>A</sub> × σ<sub>B</sub>) = 48 ÷ (6 × 8) = 48 ÷ 48 = 1, which matches the stated correlation exactly. The variance of Stock A is therefore 6<sup>2</sup> = 36. In economic terms, a correlation of +1 means Stocks A and B move in perfect lockstep: whenever Stock B moves up or down by one standard deviation, Stock A moves in the same direction by exactly one standard deviation. Notice that expected returns tell us only where the center of each distribution sits, not how widely returns spread around that center, which is why the values 90 and 40 are irrelevant to computing standard deviation.</p>
+<p><strong>Exam watch-out:</strong> If a similar question ever gave a correlation of 0 and a covariance of 0, you could <em>not</em> solve for σ<sub>A</sub> because you would end up dividing zero by zero. Here ρ = 1 ≠ 0, so the computation is well defined.</p>
 </div></details>
-<details class="q" id="q2"><summary><b>Q2</b><span>1-day 95% parametric VaR: ₹10,00,000, σ 2%, mean 0</span></summary><div class="a">
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">VaR %</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>z</mi><mo>×</mo><mi>σ</mi><mo>−</mo><mi>μ</mi><mo>=</mo><mn>1.645</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>−</mo><mn>0</mn><mo>=</mo><mn>3.29</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">VaR ₹</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>10</mn><mo>,</mo><mn>00</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>3.29</mn><mi>%</mi><mo>=</mo><mi class="t" mathvariant="normal">₹32,900</mi></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Meaning:</strong> with 95% confidence, the one-day loss will not exceed ₹32,900. On about 1 day in 20 it will. This assumes normal returns. (At 99%: 2.326 × 2% = 4.652%, or ₹46,520.)</p>
+
+<details class="q" id="q2"><summary><b>Q2</b><span>What is the 1-day 95% parametric VaR of a ₹10,00,000 portfolio with daily standard deviation 2% and mean daily return 0%?</span></summary><div class="a">
+<p><strong>The 1-day 95% parametric Value at Risk (VaR) is 3.29% in percentage terms and ₹32,900 in rupee terms.</strong></p>
+<p><strong>Concept and setup.</strong> The parametric (variance–covariance) method assumes that daily portfolio returns follow a normal distribution characterized completely by their mean (μ) and standard deviation (σ). To find the 1-day VaR at a 95% confidence level, we look at the left tail of the return distribution—specifically the cut-off point beyond which the worst 5% of daily returns fall (significance level α = 1 − 0.95 = 5%). For a standard normal distribution, the one-tailed z-score corresponding to 95% confidence is 1.645. (The 99% z-value of 2.326 is provided in the question as a distractor to check whether you select the right confidence level.)</p>
+<p><strong>Step 1: Compute VaR in percentage terms.</strong> Expressing VaR as a positive loss number, the parametric formula is:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">VaR</mi><mrow><mn>95</mn><mi>%</mi></mrow></msub><mi class="t" mathvariant="normal"> (%)</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>z</mi><mrow><mn>0.95</mn></mrow></msub><mo>×</mo><mi>σ</mi><mo>−</mo><mi>μ</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1.645</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>−</mo><mn>0</mn><mi>%</mi><mo>=</mo><mn>3.29</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Step 2: Convert percentage VaR into rupee terms.</strong> Multiply the percentage VaR by the current market value of the portfolio (₹10,00,000):</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">VaR</mi><mrow><mn>95</mn><mi>%</mi></mrow></msub><mi class="t" mathvariant="normal"> (₹)</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>10</mn><mo>,</mo><mn>00</mn><mo>,</mo><mn>000</mn><mo>×</mo><mn>0.0329</mn><mo>=</mo><mi class="t" mathvariant="normal">₹32,900</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Interpretation in plain English.</strong> Under the assumption that daily returns are normally distributed with zero mean and 2% volatility, the portfolio manager can be 95% confident that the portfolio will not lose more than ₹32,900 (or 3.29% of its value) over the next trading day. Equivalently, on roughly 5% of trading days—about 1 day in every 20 trading days, or roughly once a month—the loss is expected to exceed ₹32,900.</p>
+<p><strong>Important caveats to mention in an exam.</strong> First, VaR is only a <em>threshold</em>; it does not tell you how bad the loss will be on the 5% of days when the threshold is breached (that question is answered by Expected Shortfall). Second, because the parametric method relies on the normal distribution, it tends to underestimate true tail risk when actual financial returns exhibit fat tails (leptokurtosis) or negative skewness. For comparison, if the question had asked for the 1-day 99% VaR, the loss threshold would be 2.326 × 2% = 4.652%, or ₹46,520.</p>
 </div></details>
-<details class="q" id="q3"><summary><b>Q3</b><span>LGD from ECL 12, PD 4%, EAD 500</span></summary><div class="a">
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">ECL</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">LGD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">LGD</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">ECL</mi><mrow><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mrow></mfrac></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mn>12</mn><mrow><mn>0.04</mn><mo>×</mo><mn>500</mn></mrow></mfrac><mo>=</mo><mfrac><mn>12</mn><mn>20</mn></mfrac><mo>=</mo><mn>60</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Answer: 60%.</strong> The bank expects to lose ₹60 of every ₹100 in default and recover ₹40. Not used: the sanctioned amount (exposure at default is what matters), GNPA (loans already bad) and the interest rate (income, not loss).</p>
+
+<details class="q" id="q3"><summary><b>Q3</b><span>Can you compute Loss Given Default (LGD) from sanctioned ₹600 Cr, EAD ₹500 Cr, PD 4%, GNPA 3%, interest rate 14%, and ECL ₹12 Cr?</span></summary><div class="a">
+<p><strong>Yes, the Loss Given Default (LGD) can be computed directly from the data provided, and it equals 60%.</strong> This implies that when a loan defaults, the bank expects to lose 60% of the defaulted exposure (₹60 per ₹100) and recover the remaining 40% (₹40 per ₹100).</p>
+<p><strong>Governing formula.</strong> Under the Expected Credit Loss (ECL) framework (Ind AS 109 / IFRS 9), the 12-month expected credit loss of a portfolio is the product of three core risk parameters:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">ECL</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">LGD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mtd></mtr></mtable></semantics></math></div>
+<p>Here, PD is the 12-month probability that a borrower defaults, LGD is the fraction of exposure the bank loses if default happens, and EAD is the total rupee exposure at the moment of default. Since the CFO has provided ECL (₹12 Cr), PD (4% = 0.04), and EAD (₹500 Cr), we can rearrange the formula to solve for LGD.</p>
+<p><strong>Step 1: Compute the expected defaulted exposure.</strong> If 4% of the ₹500 Cr exposure defaults over the next 12 months, the expected amount entering default is:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>0.04</mn><mo>×</mo><mn>500</mn><mo>=</mo><mi class="t" mathvariant="normal">₹20 Cr</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Step 2: Divide ECL by the expected defaulted exposure to obtain LGD.</strong></p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">LGD</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">ECL</mi><mrow><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mrow></mfrac><mo>=</mo><mfrac><mn>12</mn><mn>20</mn></mfrac><mo>=</mo><mn>0.60</mn><mo>=</mo><mn>60</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Why the other three figures are not used (this is where marks are earned):</strong></p>
+<ul>
+<li><strong>Total sanctioned amount (₹600 Cr):</strong> Sanctioned amount is the maximum credit limit approved, not the amount actually drawn and outstanding at default. The ₹100 Cr difference represents undrawn limits or already repaid principal; what the bank can lose on default is captured by EAD (₹500 Cr).</li>
+<li><strong>GNPA (3%):</strong> Gross Non-Performing Assets measures the share of loans that have <em>already</em> crossed 90+ days past due on the balance sheet. It is a backward-looking stock metric, whereas 12-month PD and ECL are forward-looking estimates of future losses.</li>
+<li><strong>Average interest rate (14% p.a.):</strong> This is the pricing/revenue earned on performing loans. While a lender hopes interest income compensates it for expected credit loss, the interest rate does not enter the arithmetic definition of LGD.</li>
+</ul>
+<p><strong>Interpretation for the Board’s Risk Committee.</strong> An LGD of 60% (recovery rate of 40%) means that for every ₹100 of unsecured personal loan exposure that defaults, the bank expects to lose ₹60 net of collections and recovery costs. Checking our work forward: 4% × 60% × ₹500 Cr = ₹12 Cr, which matches the given ECL.</p>
 </div></details>
-<details class="q" id="q4"><summary><b>Q4</b><span>60+ DPD rate in each scenario, and which has the lower current rate?</span></summary><div class="a">
-<p>60+: Scenario 1 = 0/10 = <strong>0%</strong>. Scenario 2 = 3/10 (L, Q, T) = <strong>30%</strong>.<br />
-Current rate: Scenario 1 = 7/10 = 70%. Scenario 2 = 7/10 = 70%. <strong>They are equal, so neither is lower.</strong><br />
-Scenario 2 is still riskier, because its three late accounts are much later. This is by number of accounts; without balances we cannot compare by value.</p>
-</div></details>
-<details class="q" id="q5"><summary><b>Q5</b><span>Continuously compounded return, close of 10 Dec to close of 17 Dec</span></summary><div class="a">
-<p><strong>Yes.</strong> Log returns add over time. The return dated 10 Dec covers 9 → 10 Dec, before the start, so exclude it.</p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Total</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>0.115</mn><mo>+</mo><mn>0.619</mn><mo>+</mo><mn>0.424</mn><mo>−</mo><mn>1.321</mn><mo>−</mo><mn>1.983</mn></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo form="prefix" lspace="0" rspace="0">−</mo><mn>2.376</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Why it works:</strong> the middle prices cancel.</p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mo>ln</mo><mfrac><msub><mi>P</mi><mn>11</mn></msub><msub><mi>P</mi><mn>10</mn></msub></mfrac><mo>+</mo><mo>ln</mo><mfrac><msub><mi>P</mi><mn>12</mn></msub><msub><mi>P</mi><mn>11</mn></msub></mfrac><mo>+</mo><mi>…</mi><mo>+</mo><mo>ln</mo><mfrac><msub><mi>P</mi><mn>17</mn></msub><msub><mi>P</mi><mn>16</mn></msub></mfrac></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>ln</mo><mfrac><msub><mi>P</mi><mn>17</mn></msub><msub><mi>P</mi><mn>10</mn></msub></mfrac></mtd></mtr></mtable></semantics></math></div>
-<p>As a simple return it is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mo>−</mo><mn>0.02376</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>=</mo><mo>−</mo><mn>2.35</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">e^{-0.02376} - 1 = -2.35\%</annotation></semantics></math>. Do not add simple daily returns; those must be multiplied as (1 + r).</p>
-</div></details>
-<details class="q" id="q6"><summary><b>Q6</b><span>99% Expected Shortfall from losses 6, 7, 8, 6, 8 lakh</span></summary><div class="a">
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">ES</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mn>6</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>8</mn></mrow><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>35</mn><mn>5</mn></mfrac><mo>=</mo><mi class="t" mathvariant="normal">₹7 lakh</mi></mtd></mtr></mtable></semantics></math></div>
-<p>VaR says the loss passes ₹5 lakh on 1% of days. ES says that when it does, it averages ₹7 lakh. Five breaches in 500 days is exactly 1%, so the VaR also looks well calibrated.</p>
-</div></details>
-<details class="q" id="q7"><summary><b>Q7</b><span>PCR of Segment A</span></summary><div class="a">
-<p>PCR = provisions ÷ GNPA, so weight by share of GNPA.</p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">PCR</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>0.10</mn><mo>×</mo><mn>80</mn><mi>%</mi><mo>+</mo><mn>0.90</mn><mo>×</mo><mn>50</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>8</mn><mi>%</mi><mo>+</mo><mn>45</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>53</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Check:</strong> with GNPA of 10 and 90, provisions are 8 and 45, so 53 ÷ 100. The simple average (65%) is wrong because Bank 2 holds nine-tenths of the bad loans.</p>
-</div></details>
-<details class="q" id="q8"><summary><b>Q8</b><span>“Stock Q gives more weight to the previous day’s squared residual than P”</span></summary><div class="a">
-<p><strong>Disagree.</strong></p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msubsup><mi>σ</mi><mi>t</mi><mn>2</mn></msubsup></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>ω</mi><mo>+</mo><mi>α</mi><mspace width="0.167em"></mspace><msubsup><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>β</mi><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup></mtd></mtr></mtable></semantics></math></div>
-<p>The weight on the squared residual is α: Q has 0.05, P has 0.15. P gives <strong>three times</strong> more.<br />
-Q gives more weight to the previous day’s <em>variance</em> (β 0.90 against 0.80), so its volatility is smoother. Persistence α + β is 0.95 for both, so shocks fade at the same speed; P simply jumps more when news arrives.</p>
-</div></details>
-<details class="q" id="q9"><summary><b>Q9</b><span>Which portfolios can be on the efficient frontier?</span></summary><div class="a">
-<p><strong>Statement (b) is correct: R cannot.</strong> P earns 10% at 12% risk; R earns 9% at 14% risk. P is better on both, so R is dominated.<br />
-(a) and (c) are wrong: S and Q have more risk but also more return, so nothing here dominates them. (d) is wrong because of R.<br />
-P, Q and S <em>could</em> be on the frontier. We cannot confirm it without seeing every possible portfolio. A useful extra: return per unit of extra risk falls from P→Q (2/3) to Q→S (2/5), which fits the frontier’s bent shape.</p>
-</div></details>
-<details class="q" id="q10"><summary><b>Q10</b><span>Premise of the Standard Coverage Test</span></summary><div class="a">
-<p>If a VaR model at significance α is correct, actual losses should be worse than VaR on about α of days. The test compares the <strong>observed</strong> share of violations (α̂) with the <strong>promised</strong> share (α), and asks if the gap is bigger than chance would produce.<br />
-<strong>Example.</strong> 5% VaR over 500 days: expect 25 violations. 27 is normal variation, so the model stands. 60 means it underestimates risk and capital is too thin. 5 means it overestimates risk and capital is idle.<br />
-<strong>Limitation:</strong> it counts violations. It ignores how large they are and whether they come in clusters.</p>
-</div></details>
-<details class="q" id="q11"><summary><b>Q11</b><span>How is ESG fundamentally different, and why was it needed?</span></summary><div class="a">
-<p><strong>Difference.</strong> Traditional frameworks judge a company by its financial statements: past, short-term, for shareholders. ESG looks at environmental, social and governance factors that are <em>outside</em> those statements but later become financial. It is forward-looking, long-term, and considers all stakeholders. It also brings in <em>double materiality</em>: not only how the world affects the company, but how the company affects the world.<br />
-<strong>Need, through examples.</strong> <em>Governance:</em> Satyam (2009) had excellent ratios, but its cash was fictitious. Weak board oversight was the warning, and no ratio showed it. <em>Environmental:</em> Volkswagen (2015) reported strong profits while its software cheated emission tests; penalties and settlements ran to tens of billions. <em>Social:</em> Boohoo (2020) saw its shares fall sharply within days of reports on pay at supplier factories.<br />
-In each case the financials looked fine until the day they did not. The 2004 UN Global Compact report <em>Who Cares Wins</em> made this argument to the investment industry.<br />
-<strong>Limitation:</strong> data is less standardised, ratings disagree, and greenwashing is possible. So ESG adds to financial analysis; it does not replace it.</p>
-</div></details>
-<details class="q" id="q12"><summary><b>Q12</b><span>Why should a lending bank worry about climate risk? Which disclosure frameworks, and how do they differ?</span></summary><div class="a">
-<p><strong>Why.</strong> Climate risk acts through the bank’s existing risks.<br />
-1. <strong>PD rises (physical):</strong> a failed monsoon stops farmers repaying crop loans, all in one district at once, so defaults are correlated.<br />
-2. <strong>LGD rises (physical):</strong> a flood damages the house held as security on a 20-year loan.<br />
-3. <strong>Stranded assets (transition):</strong> a coal plant financed for 25 years closes early because of carbon policy, with debt outstanding.<br />
-4. <strong>Business models die (transition):</strong> a supplier of engine parts loses its market to EVs.<br />
-5. <strong>Operational:</strong> flooded branches and data centres.</p>
-<p>Past data does not contain these events, so the bank needs scenario analysis and stress tests.<br />
-<strong>Frameworks.</strong> <strong>TCFD</strong> (2017): four pillars (governance, strategy, risk management, metrics and targets), climate only, for investors, voluntary, disbanded October 2023. <strong>IFRS S1/S2</strong> (ISSB, 2023): builds on the same pillars, but is a formal standard, with industry metrics and Scope 3; S1 is general, S2 is climate. <strong>GRI</strong>: how the company affects the world, for all stakeholders. <strong>ESRS</strong> (EU): double materiality, legally required for companies in scope. <strong>TNFD</strong>: nature rather than climate. In India, BRSR for the top 1,000 listed companies, and an RBI draft for banks (February 2024).<br />
-<strong>The main difference is direction:</strong> TCFD and ISSB look at climate’s effect on the company, GRI at the company’s effect on the world, ESRS at both.</p>
-</div></details>
-<details class="q" id="q13"><summary><b>Q13</b><span>“Originated ₹3,500 crore in Q2 FY26”: are thoughts (a) and (b) right?</span></summary><div class="a">
-<p><strong>Both are incorrect.</strong> Originations are the new loans <em>disbursed</em> during the quarter, July to September 2025.<br />
-(a) Interest is income earned later. It is never added to originations.<br />
-(b) Outstanding balance is a <em>stock</em> on a date. It falls as customers repay, and it includes loans from earlier periods. Originations are a <em>flow</em>, fixed once disbursed.<br />
-Example: if ₹400 crore of principal is repaid by 30 September, originations stay at ₹3,500 crore, while the amount outstanding on these loans is about ₹3,100 crore.</p>
-</div></details>
-<details class="q" id="q14"><summary><b>Q14</b><span>Provision table: the anomaly, and the P&L entry</span></summary><div class="a">
-<p><strong>(a)</strong> The 60–89 rate (10%) is lower than the 30–59 rate (15%). A loan further behind is more likely to default, so its rate should be higher. Rates should rise with DPD. Also, no provision is shown for current (0 DPD) loans, although standard assets normally need a small one.<br />
-<strong>(b)</strong> July’s closing stock P<sub>2</sub> = 0.01B1 + 0.15B2 + 0.10B3 + 1.00B4.</p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">P&amp;L charge</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub><mo>−</mo><msub><mi>P</mi><mn>1</mn></msub></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mrow><mo stretchy="true" form="prefix" lspace="0" rspace="0">(</mo><mn>0.01</mn><msub><mi>B</mi><mn>1</mn></msub><mo>+</mo><mn>0.15</mn><msub><mi>B</mi><mn>2</mn></msub><mo>+</mo><mn>0.10</mn><msub><mi>B</mi><mn>3</mn></msub><mo>+</mo><mn>1.00</mn><msub><mi>B</mi><mn>4</mn></msub><mo stretchy="true" form="postfix" lspace="0" rspace="0">)</mo></mrow><mo>−</mo><msub><mi>P</mi><mn>1</mn></msub></mtd></mtr></mtable></semantics></math></div>
-<p><strong>With numbers:</strong> if the balances were 100, 40, 20 and 10, then P<sub>2</sub> = 1 + 6 + 2 + 10 = 19. If P1 = 15, the charge is 4.</p>
-<p>Only the change is charged, because P1 has already been expensed. If the result is negative, it is a release and adds to profit. If loans were written off against provisions during July, add that amount to the charge.</p>
-</div></details>
-<details class="q" id="q15"><summary><b>Q15</b><span>Confusion matrix: 500 borrowers, 40 defaults, 60 flagged, 30 correct</span></summary><div class="a">
-<p><strong>Yes, it can be built.</strong> TP = 30. FN = 40 − 30 = 10. FP = 60 − 30 = 30. TN = 500 − 30 − 10 − 30 = 430.</p>
+
+<details class="q" id="q4"><summary><b>Q4</b><span>What is the 60+ DPD rate (by number of accounts) for Scenario 1 and Scenario 2, and which scenario has the lower current rate?</span></summary><div class="a">
+<p><strong>The 60+ DPD rate by number of accounts is 0% for Scenario 1 and 30% for Scenario 2. Both scenarios have the exact same current (0 DPD) rate of 70%, so neither scenario has a lower current rate.</strong></p>
+<p><strong>Understanding the metric.</strong> When a question specifies “by number of accounts” (volume basis), every customer counts equally as 1 account regardless of loan size. Each scenario contains exactly 10 customers, so the denominator for all rates is 10. A bucket labeled “60+ DPD” includes every account that is 60 or more days past due (that is, 60–89 DPD, 90+ DPD, and beyond). A “current” account is strictly one with 0 days past due.</p>
+<p><strong>Account-by-account classification:</strong></p>
 <div class="tw"><table>
 <thead>
 <tr class="header">
-<th></th>
-<th>Predicted default</th>
-<th>Predicted no default</th>
-<th>Total</th>
+<th>Delinquency bucket</th>
+<th>Scenario 1 accounts</th>
+<th>Count (%)</th>
+<th>Scenario 2 accounts</th>
+<th>Count (%)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Actual default</td>
-<td><strong>TP 30</strong></td>
-<td><strong>FN 10</strong></td>
-<td>40</td>
+<td>Current (0 DPD)</td>
+<td>A, B, C, D, G, I, J</td>
+<td>7 of 10 (<strong>70%</strong>)</td>
+<td>K, M, N, O, P, R, S</td>
+<td>7 of 10 (<strong>70%</strong>)</td>
 </tr>
 <tr class="even">
-<td>Actual no default</td>
-<td><strong>FP 30</strong></td>
-<td><strong>TN 430</strong></td>
-<td>460</td>
+<td>1–29 DPD</td>
+<td>E, F</td>
+<td>2 of 10 (20%)</td>
+<td>None</td>
+<td>0 of 10 (0%)</td>
 </tr>
 <tr class="odd">
-<td>Total</td>
-<td>60</td>
-<td>440</td>
-<td>500</td>
+<td>30–59 DPD</td>
+<td>H</td>
+<td>1 of 10 (10%)</td>
+<td>None</td>
+<td>0 of 10 (0%)</td>
+</tr>
+<tr class="even">
+<td>60–89 DPD (60+ DPD)</td>
+<td>None</td>
+<td>0 of 10 (<strong>0%</strong>)</td>
+<td>L, Q, T</td>
+<td>3 of 10 (<strong>30%</strong>)</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td><strong>10 customers</strong></td>
+<td><strong>100%</strong></td>
+<td><strong>10 customers</strong></td>
+<td><strong>100%</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Extra:</strong></p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">TPR</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mn>30</mn><mn>40</mn></mfrac><mo>=</mo><mn>75</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">FPR</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mn>30</mn><mn>460</mn></mfrac><mo>=</mo><mn>6.5</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Precision</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mn>30</mn><mn>60</mn></mfrac><mo>=</mo><mn>50</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Accuracy</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mn>460</mn><mn>500</mn></mfrac><mo>=</mo><mn>92</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
-<p>A model that flags nobody also gets 92%, so accuracy is not impressive here.</p>
+<p><strong>Direct answers to both parts:</strong></p>
+<ul>
+<li><strong>60+ DPD rate:</strong> Scenario 1 has zero accounts that are 60 or more days past due, so its 60+ DPD rate is 0 ÷ 10 = <strong>0%</strong>. Scenario 2 has three accounts in the 60–89 DPD bucket (Customers L, Q, and T), so its 60+ DPD rate is 3 ÷ 10 = <strong>30%</strong>.</li>
+<li><strong>Lower current rate:</strong> Scenario 1 has 7 current accounts (7 ÷ 10 = 70%) and Scenario 2 also has 7 current accounts (7 ÷ 10 = 70%). Therefore, the two current rates are equal, and <strong>neither scenario has a lower current rate</strong>.</li>
+</ul>
+<p><strong>Analytical insight (why Scenario 2 is still far riskier in volume terms).</strong> This question highlights a classic limitation of looking only at the headline “current” rate or total delinquency rate. Both portfolios show 70% current accounts and 30% delinquent accounts (3 out of 10 customers late). Yet the <em>severity</em> of delinquency is completely different: in Scenario 1, the three late borrowers are only mildly overdue (two at 1–29 DPD and one at 30–59 DPD), whereas in Scenario 2, all three late borrowers are severely overdue (60–89 DPD) and sit one step away from becoming 90+ DPD Non-Performing Assets (NPAs). Finally, remember that all conclusions here are in <em>account-count (volume)</em> terms only; because no rupee loan balances are given, we cannot determine which portfolio carries greater risk in <em>value (rupee)</em> terms.</p>
 </div></details>
-<details class="q" id="q16"><summary><b>Q16</b><span>Recovery table on an ₹80 crore write-off</span></summary><div class="a">
-<p><strong>(a)</strong> Each month’s recovery is the change in the cumulative rate × 80. For month 4:</p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mrow><mo stretchy="true" form="prefix" lspace="0" rspace="0">(</mo><mn>20</mn><mi>%</mi><mo>−</mo><mn>10</mn><mi>%</mi><mo stretchy="true" form="postfix" lspace="0" rspace="0">)</mo></mrow><mo>×</mo><mn>80</mn></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi class="t" mathvariant="normal">₹8 crore</mi></mtd></mtr></mtable></semantics></math></div>
+
+<details class="q" id="q5"><summary><b>Q5</b><span>Can the cumulative continuously compounded return on Stock A from the close of 10-Dec-24 to the close of 17-Dec-24 be computed? Provide rationale and methodology.</span></summary><div class="a">
+<p><strong>Yes, the cumulative continuously compounded return can be computed directly from the table, and it is −2.376%.</strong></p>
+<p><strong>Why continuously compounded (log) returns can be added.</strong> A daily continuously compounded return is defined as r<sub>t</sub> = ln(P<sub>t</sub> ÷ P<sub>t−1</sub>). Because of the fundamental property of logarithms (ln a + ln b = ln(a × b)), when you sum consecutive daily log returns, all intermediate closing prices cancel out (this is called a telescoping sum):</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mo>ln</mo><mfrac><msub><mi>P</mi><mrow><mn>11</mn></mrow></msub><msub><mi>P</mi><mrow><mn>10</mn></mrow></msub></mfrac><mo>+</mo><mo>ln</mo><mfrac><msub><mi>P</mi><mrow><mn>12</mn></mrow></msub><msub><mi>P</mi><mrow><mn>11</mn></mrow></msub></mfrac><mo>+</mo><mo>ln</mo><mfrac><msub><mi>P</mi><mrow><mn>13</mn></mrow></msub><msub><mi>P</mi><mrow><mn>12</mn></mrow></msub></mfrac><mo>+</mo><mo>ln</mo><mfrac><msub><mi>P</mi><mrow><mn>16</mn></mrow></msub><msub><mi>P</mi><mrow><mn>13</mn></mrow></msub></mfrac><mo>+</mo><mo>ln</mo><mfrac><msub><mi>P</mi><mrow><mn>17</mn></mrow></msub><msub><mi>P</mi><mrow><mn>16</mn></mrow></msub></mfrac></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>ln</mo><mfrac><msub><mi>P</mi><mrow><mn>17</mn></mrow></msub><msub><mi>P</mi><mrow><mn>10</mn></mrow></msub></mfrac></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Which rows to include (and why 10-Dec-24 must be excluded).</strong> The return reported on a given date measures the price change from the <em>previous trading day’s close</em> to that date’s close. The period we want starts at the <em>close of 10-Dec-24</em> and ends at the <em>close of 17-Dec-24</em>. Therefore:</p>
+<ul>
+<li>The row dated <strong>09-Dec-24</strong> (+0.149%) covers 08-Dec close → 09-Dec close: <em>exclude</em>.</li>
+<li>The row dated <strong>10-Dec-24</strong> (−0.441%) covers 09-Dec close → 10-Dec close, which happened <em>before</em> our starting point: <em>exclude</em>.</li>
+<li>The five rows from <strong>11-Dec-24 through 17-Dec-24</strong> cover every trading step from the close of 10-Dec-24 to the close of 17-Dec-24: <em>include all five</em>. (The weekend gap between 13-Dec and 16-Dec does not break the chain because 16-Dec’s return measures 13-Dec close → 16-Dec close.)</li>
+</ul>
+<p><strong>Step-by-step summation of the natural log daily returns:</strong></p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>R</mi><mrow><mi class="t" mathvariant="normal">log</mi></mrow></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>(</mo><mo>−</mo><mn>0.115</mn><mi>%</mi><mo>)</mo><mo>+</mo><mn>0.619</mn><mi>%</mi><mo>+</mo><mn>0.424</mn><mi>%</mi><mo>+</mo><mo>(</mo><mo>−</mo><mn>1.321</mn><mi>%</mi><mo>)</mo><mo>+</mo><mo>(</mo><mo>−</mo><mn>1.983</mn><mi>%</mi><mo>)</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>0.504</mn><mi>%</mi><mo>+</mo><mn>0.424</mn><mi>%</mi><mo>−</mo><mn>1.321</mn><mi>%</mi><mo>−</mo><mn>1.983</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>0.928</mn><mi>%</mi><mo>−</mo><mn>1.321</mn><mi>%</mi><mo>−</mo><mn>1.983</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>−</mo><mn>0.393</mn><mi>%</mi><mo>−</mo><mn>1.983</mn><mi>%</mi><mo>=</mo><mo>−</mo><mn>2.376</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Sanity check and contrast with simple returns.</strong> Note that the question explicitly asks for the cumulative return on a <em>continuously compounded basis</em>, so we must use the natural log column—not the simple daily return column. If you ever wanted to convert the cumulative log return of −2.376% into an equivalent simple percentage drop in Stock A’s price over that week, you would calculate e<sup>−0.02376</sup> − 1 = −0.02348, or approximately <strong>−2.35%</strong>. By contrast, simple daily returns can never be added together across days; to compound simple returns you must multiply (1 + r<sub>1</sub>)(1 + r<sub>2</sub>)…(1 + r<sub>n</sub>) − 1.</p>
+</div></details>
+
+<details class="q" id="q6"><summary><b>Q6</b><span>A portfolio’s 1-day 99% VaR is ₹5 lakh (estimated over 500 days). Losses exceeding VaR were ₹6, ₹7, ₹8, ₹6, and ₹8 lakh. What is the 1-day 99% Expected Shortfall?</span></summary><div class="a">
+<p><strong>The 1-day 99% Expected Shortfall (ES) of the portfolio is ₹7 lakh.</strong></p>
+<p><strong>Concept and definition.</strong> Expected Shortfall—also called Conditional Value at Risk (CVaR), Expected Tail Loss (ETL), or Tail VaR—answers the question that VaR leaves unanswered: <em>“Given that a loss is bad enough to breach the VaR threshold, how large is that loss on average?”</em> Mathematically, it is the simple arithmetic mean of all losses that strictly exceed the VaR cutoff.</p>
+<p><strong>Calculation.</strong> Over the 500-day sample, the loss exceeded the 1-day 99% VaR of ₹5 lakh on 5 days, with tail losses of ₹6 lakh, ₹7 lakh, ₹8 lakh, ₹6 lakh, and ₹8 lakh. We average only these 5 tail observations:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">ES</mi><mrow><mn>99</mn><mi>%</mi></mrow></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mn>6</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>8</mn></mrow><mn>5</mn></mfrac><mo>=</mo><mfrac><mn>35</mn><mn>5</mn></mfrac><mo>=</mo><mi class="t" mathvariant="normal">₹7 lakh</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Common traps to avoid.</strong> Do <em>not</em> include the ₹5 lakh VaR value itself in the numerator, and do <em>not</em> divide by the total number of days (500). Expected Shortfall is a <em>conditional</em> average—it averages only over the breach days (the worst 1% tail).</p>
+<p><strong>Interpretation and bonus observation.</strong> VaR tells risk managers that on 1% of trading days, losses will exceed ₹5 lakh. Expected Shortfall adds the critical severity information: when those worst-1% days occur, the portfolio loses <strong>₹7 lakh on average</strong>. Moreover, notice that 5 breaches out of 500 days equals 5 ÷ 500 = 1.0%, which matches the exact 1% tail probability promised by a 99% VaR model. That tells us the VaR threshold itself is well calibrated on frequency, even though regulators (under Basel’s Fundamental Review of the Trading Book, FRTB) prefer ES over VaR because ES captures tail severity and is a coherent risk measure (always sub-additive).</p>
+</div></details>
+
+<details class="q" id="q7"><summary><b>Q7</b><span>Segment A consists of Bank 1 (10% of GNPA, 80% PCR) and Bank 2 (90% of GNPA, 50% PCR). What is the PCR of Segment A?</span></summary><div class="a">
+<p><strong>The Provision Coverage Ratio (PCR) of Segment A is 53%.</strong></p>
+<p><strong>Why you must use a weighted average, not a simple average.</strong> The Provision Coverage Ratio is defined as total provisions held divided by total Gross Non-Performing Assets:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">PCR</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">Total provisions</mi><mi class="t" mathvariant="normal">Total GNPA</mi></mfrac></mtd></mtr></mtable></semantics></math></div>
+<p>Because the denominator of PCR is GNPA, combining two banks into a single segment requires weighting each bank’s PCR by its <strong>share of the segment’s total GNPA</strong>. A simple arithmetic average of 80% and 50% (which would wrongly give 65%) treats both banks as equally large, ignoring the fact that Bank 2 holds nine times as much bad debt as Bank 1.</p>
+<p><strong>Method 1: GNPA-weighted average formula.</strong></p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">PCR</mi><mrow><mi class="t" mathvariant="normal">Segment A</mi></mrow></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>(</mo><msub><mi>w</mi><mn>1</mn></msub><mo>×</mo><msub><mi class="t" mathvariant="normal">PCR</mi><mn>1</mn></msub><mo>)</mo><mo>+</mo><mo>(</mo><msub><mi>w</mi><mn>2</mn></msub><mo>×</mo><msub><mi class="t" mathvariant="normal">PCR</mi><mn>2</mn></msub><mo>)</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>(</mo><mn>0.10</mn><mo>×</mo><mn>80</mn><mi>%</mi><mo>)</mo><mo>+</mo><mo>(</mo><mn>0.90</mn><mo>×</mo><mn>50</mn><mi>%</mi><mo>)</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>8</mn><mi>%</mi><mo>+</mo><mn>45</mn><mi>%</mi><mo>=</mo><mn>53</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Method 2: Concrete rupee verification.</strong> Assume Segment A has a total GNPA of ₹100 Cr. Then Bank 1 holds ₹10 Cr of GNPA and provides 80% × 10 = ₹8 Cr. Bank 2 holds ₹90 Cr of GNPA and provides 50% × 90 = ₹45 Cr. Together, Segment A holds ₹53 Cr of provisions against ₹100 Cr of GNPA, giving a combined PCR of 53 ÷ 100 = <strong>53%</strong>. Because Bank 2 dominates the segment’s bad-loan pool, the segment’s overall coverage is pulled very close to Bank 2’s 50% PCR.</p>
+</div></details>
+
+<details class="q" id="q8"><summary><b>Q8</b><span>GARCH(1,1): Stock P (α = 0.15, β = 0.80) vs Stock Q (α = 0.05, β = 0.90). Evaluate: “Stock Q’s variance gives more weight to the previous day’s squared residual than Stock P’s.”</span></summary><div class="a">
+<p><strong>I disagree with the statement. It is factually incorrect because it reverses the roles of the two GARCH parameters, alpha (α) and beta (β).</strong></p>
+<p><strong>The GARCH(1,1) variance equation.</strong> In a standard GARCH(1,1) model, today’s conditional variance (σ<sub>t</sub><sup>2</sup>) is a weighted sum of three components: a constant baseline variance term (ω), yesterday’s squared unexpected return or residual (ε<sub>t−1</sub><sup>2</sup>), and yesterday’s conditional variance (σ<sub>t−1</sub><sup>2</sup>):</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msubsup><mi>σ</mi><mi>t</mi><mn>2</mn></msubsup></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>ω</mi><mo>+</mo><mi>α</mi><mspace width="0.167em"></mspace><msubsup><mi>ε</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup><mo>+</mo><mi>β</mi><mspace width="0.167em"></mspace><msubsup><mi>σ</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow><mn>2</mn></msubsup></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Exact meaning of each parameter:</strong></p>
+<ul>
+<li><strong>Alpha (α)</strong> is the weight given to the <em>previous day’s squared residual</em> (ε<sub>t−1</sub><sup>2</sup>). It measures how sharply today’s volatility reacts to a fresh shock or surprise news event. Comparing the two stocks, Stock P has α = 0.15 whereas Stock Q has α = 0.05. Therefore, <strong>Stock P gives three times as much weight</strong> (0.15 ÷ 0.05 = 3) to the previous day’s squared residual as Stock Q does.</li>
+<li><strong>Beta (β)</strong> is the weight given to the <em>previous day’s conditional variance</em> (σ<sub>t−1</sub><sup>2</sup>). It measures volatility memory or smoothness. Stock Q has the higher β (0.90 vs 0.80), meaning Stock Q’s variance relies more heavily on yesterday’s variance estimate and changes more gradually over time.</li>
+</ul>
+<p><strong>Bonus insight on persistence (α + β).</strong> Notice that for both stocks, the sum α + β is identical: 0.15 + 0.80 = 0.95 for Stock P, and 0.05 + 0.90 = 0.95 for Stock Q. Because α + β governs how slowly a volatility shock decays back toward the long-run average variance (both are close to 1, showing high persistence), shocks fade away at the same overall speed for both stocks. The difference lies in the <em>shape</em> of their volatility paths: Stock P is “spiky” and news-sensitive (it jumps sharply on a big surprise return), whereas Stock Q is smoother and more sluggish (it moves slowly, carrying yesterday’s variance level forward).</p>
+</div></details>
+
+<details class="q" id="q9"><summary><b>Q9</b><span>Portfolios P (10%, 12%), Q (12%, 15%), R (9%, 14%), and S (14%, 20%): which of statements (a)–(d) is correct? Justify your response.</span></summary><div class="a">
+<p><strong>Statement (b) is correct: “Portfolio R cannot lie on the efficient frontier.” All three other statements—(a), (c), and (d)—are incorrect.</strong></p>
+<p><strong>What the efficient frontier requires.</strong> Under Markowitz’s Modern Portfolio Theory, a portfolio lies on the efficient frontier only if it is <em>not dominated</em> by any other feasible portfolio. A portfolio is dominated if there exists another portfolio built from the same assets that offers either a higher expected return for the same (or lower) risk, or lower risk for the same (or higher) expected return. Because all four portfolios are built from the same set of stocks, they belong to the same feasible investment set.</p>
+<p><strong>Direct comparison of all four portfolios:</strong></p>
 <div class="tw"><table>
 <thead>
 <tr class="header">
-<th>Month</th>
+<th>Portfolio</th>
+<th>Expected return</th>
+<th>Std. deviation (risk)</th>
+<th>Dominated by any portfolio listed?</th>
+<th>Could it lie on the frontier?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>P</strong></td>
+<td>10%</td>
+<td>12%</td>
+<td>No — lowest risk in the table</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td><strong>Q</strong></td>
+<td>12%</td>
+<td>15%</td>
+<td>No — higher return than P, lower risk than S</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td><strong>R</strong></td>
+<td>9%</td>
+<td>14%</td>
+<td><strong>Yes — strictly dominated by P</strong></td>
+<td><strong>No (cannot)</strong></td>
+</tr>
+<tr class="even">
+<td><strong>S</strong></td>
+<td>14%</td>
+<td>20%</td>
+<td>No — highest return in the table</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why each statement is right or wrong:</strong></p>
+<ul>
+<li><strong>(b) is correct:</strong> Portfolio P earns an expected return of 10% with a standard deviation of 12%, whereas Portfolio R earns only 9% with a <em>higher</em> standard deviation of 14%. Because P strictly beats R on both dimensions simultaneously (1% more return and 2% less risk), no rational risk-averse investor would ever hold R. Therefore, R must lie strictly inside (below/to the right of) the efficient frontier.</li>
+<li><strong>(a) is wrong:</strong> Portfolio S has the highest risk (20%), but it also delivers the highest expected return (14%). Taking more risk in exchange for more return is precisely the trade-off along the efficient frontier, so nothing in the table rules out S.</li>
+<li><strong>(c) is wrong:</strong> Similarly, Portfolio Q offers 2% more return than P (12% vs 10%) for 3% more risk (15% vs 12%), and 2% less return than S for 5% less risk. No portfolio in the table dominates Q, so Q cannot be ruled out.</li>
+<li><strong>(d) is wrong:</strong> Because R is strictly dominated by P, it is impossible for all four portfolios to lie on the efficient frontier.</li>
+</ul>
+<p><strong>Important nuance to state clearly.</strong> We can prove with certainty that R is <em>not</em> on the efficient frontier, because finding just one dominating portfolio (P) is sufficient to disqualify it. However, we can only say that P, Q, and S <em>could</em> lie on the efficient frontier—we cannot prove they actually do without knowing every other possible portfolio combination from the underlying stocks. As a nice geometric check, the extra return per unit of extra risk decreases as we move up from P to Q to S: (12 − 10) ÷ (15 − 12) = 2/3 ≈ 0.67, whereas (14 − 12) ÷ (20 − 15) = 2/5 = 0.40. This flattening slope is consistent with the concave, upward-bending shape of a true efficient frontier.</p>
+</div></details>
+
+<details class="q" id="q10"><summary><b>Q10</b><span>What is the fundamental premise on which the Standard Coverage Test for VaR works? Explain the principle and cite an example.</span></summary><div class="a">
+<p><strong>Fundamental premise.</strong> The Standard Coverage Test (also known as Kupiec’s Proportion of Failures test, or unconditional coverage backtesting) rests on a simple calibration check: <strong>if a Value at Risk (VaR) model estimated at significance level α (confidence level 1 − α) is accurately specified, then in reality the portfolio’s actual loss should exceed the VaR forecast on approximately a fraction α of all trading days.</strong></p>
+<p><strong>How the principle works in practice.</strong> Each day where the actual loss is worse (larger) than the previous day’s VaR forecast is recorded as a <em>violation</em> (also called an exception or breach). After observing the portfolio over T trading days, the analyst computes the <em>observed violation rate</em> (α̂ = number of violations ÷ T) and compares it with the <em>promised violation rate</em> (α). Under the null hypothesis that the VaR model is correctly calibrated, the observed rate α̂ should be statistically indistinguishable from α. Of course, random chance means the exact count will rarely hit the theoretical number on the nose, so the test asks whether the gap between α̂ and α is small enough to be explained by normal sampling luck—or so large that the model must be rejected.</p>
+<p><strong>Worked numerical example.</strong> Suppose a bank runs a 1-day 95% VaR model (α = 5%) and backtests it across T = 500 trading days. The expected number of violations is 500 × 5% = 25 days.</p>
+<ul>
+<li><strong>Observed violations = 27 (α̂ = 5.4%):</strong> This is very close to the expected 25 violations. The small gap of 2 days is easily attributable to random chance, so we do not reject the model; it appears reasonably calibrated.</li>
+<li><strong>Observed violations = 60 (α̂ = 12.0%):</strong> This is far above 25. The model is systematically <em>underestimating</em> risk, which is dangerous because the bank is holding too little regulatory capital against potential losses.</li>
+<li><strong>Observed violations = 5 (α̂ = 1.0%):</strong> Although fewer breaches sound “safe,” this is far below 25. The model is systematically <em>overestimating</em> risk (being overly conservative), forcing the bank to lock up excessive, idle capital that hurts profitability.</li>
+</ul>
+<p><strong>Key limitations of the Standard Coverage Test.</strong> The test is strictly a <em>count</em> (frequency) test. It has two major blind spots: (1) it ignores the <strong>magnitude</strong> of the breaches—a model that breaches by ₹1 lakh and a model that breaches by ₹50 crore look identical in the count; and (2) it ignores <strong>clustering (independence)</strong>—it cannot tell whether 25 breaches occurred peacefully scattered across the year or slammed into the bank in 25 consecutive panic days during a crisis (which is addressed by conditional coverage tests such as Christoffersen’s test).</p>
+</div></details>
+
+<details class="q" id="q11"><summary><b>Q11</b><span>How is the ESG framework fundamentally different from traditional frameworks? Why was the need for ESG felt? Explain using specific examples.</span></summary><div class="a">
+<p><strong>How ESG differs fundamentally from traditional financial frameworks.</strong> Traditional analysis evaluates a company almost exclusively through historical financial statements—ratios such as ROE, debt-to-equity, profit margins, and cash flows. ESG (Environmental, Social, and Governance) expands the lens to examine non-financial factors that do not immediately show up on a balance sheet or income statement, yet often turn into massive financial losses or gains later. Five structural shifts distinguish the two approaches:</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Traditional financial framework</th>
+<th>ESG framework</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Information used</td>
+<td>Financial statements (revenue, profit, debt, cash flow)</td>
+<td>Environmental footprint, labor/safety practices, board governance</td>
+</tr>
+<tr class="even">
+<td>Time orientation</td>
+<td>Backward-looking; captures past performance</td>
+<td>Forward-looking; flags emerging operational, legal, and reputational risks</td>
+</tr>
+<tr class="odd">
+<td>Horizon</td>
+<td>Short- to medium-term (quarterly/annual earnings)</td>
+<td>Long-term sustainability of the business model</td>
+</tr>
+<tr class="even">
+<td>Who counts</td>
+<td>Primarily shareholders and creditors</td>
+<td>Broad stakeholders: employees, customers, suppliers, communities, regulators</td>
+</tr>
+<tr class="odd">
+<td>Materiality</td>
+<td>Single (financial) materiality: how the world affects the firm</td>
+<td>Often includes <strong>double materiality</strong>: also how the firm affects the world</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the need for ESG was felt.</strong> The formal term “ESG” gained mainstream prominence through the 2004 UN Global Compact report <em>Who Cares Wins</em>, which argued that environmental, social, and governance issues materially affect long-term shareholder value. Repeated corporate disasters proved that a company’s financial statements can look spotless right up until the day a hidden non-financial failure erupts. Three classic examples—one from each pillar—illustrate this precisely:</p>
+<ul>
+<li><strong>Governance — Satyam Computer Services (2009):</strong> Before the scandal broke, Satyam reported strong profitability, growing revenues, and healthy cash balances that satisfied traditional accounting ratios. Yet its cash was largely fictitious because weak board oversight and poor governance controls allowed top management to manipulate the books. No standard ratio flagged the fraud; only governance scrutiny could have caught it early.</li>
+<li><strong>Environmental — Volkswagen “Dieselgate” (2015):</strong> Volkswagen appeared financially robust and highly profitable while quietly installing defeat-device software to cheat emissions tests on diesel vehicles. Once regulators uncovered the environmental violation, the non-financial misconduct translated instantly into tens of billions of dollars in fines, recalls, legal settlements, and destroyed market capitalization.</li>
+<li><strong>Social — Boohoo (2020):</strong> Reports revealing poor working conditions and underpayment at supplier factories in the UK triggered an immediate consumer and investor backlash. Within days, Boohoo’s share price plunged sharply even though its historical sales growth and profit margins looked strong. Labor practices inside the supply chain proved to be a direct financial risk.</li>
+</ul>
+<p><strong>Nuance and limitations.</strong> ESG is designed to <em>complement</em> traditional financial analysis, not replace it. It faces real practical challenges: disclosures are less standardized than GAAP/IFRS accounting, different ESG rating agencies frequently give conflicting scores to the same company, and firms can engage in <em>greenwashing</em> (making sustainability claims that overstate actual behavior). Even with these limits, ignoring ESG leaves investors and lenders blind to the off-balance-sheet risks that frequently cause the largest corporate blow-ups.</p>
+</div></details>
+
+<details class="q" id="q12"><summary><b>Q12</b><span>Why should a bank in the lending business worry about climate risk? What are the leading climate disclosure frameworks, and how do they differ?</span></summary><div class="a">
+<p><strong>Why a lending bank must worry about climate risk.</strong> Climate risk is not a separate silo disconnected from banking; rather, it acts as a <em>risk multiplier</em> that flows directly through the bank’s existing credit, market, liquidity, and operational risks. Regulators and risk managers divide climate risk into two broad categories—<strong>physical risk</strong> (direct damage from weather and changing climate) and <strong>transition risk</strong> (costs of moving toward a low-carbon economy):</p>
+<ul>
+<li><strong>Higher Probability of Default (physical risk):</strong> Severe weather events disrupt borrowers’ cash flows. For example, a failed monsoon or prolonged drought prevents farmers across an entire district from repaying crop loans at the same time—meaning defaults become dangerously <em>correlated</em> across the portfolio instead of canceling out.</li>
+<li><strong>Higher Loss Given Default (physical risk):</strong> Floods, cyclones, or wildfires physically damage the collateral pledged against long-term loans. If a flood destroys a house backing a 20-year mortgage, both the borrower’s ability to pay and the bank’s recovery value fall sharply at the exact same moment.</li>
+<li><strong>Stranded assets (transition risk):</strong> Policy shifts, carbon taxes, or stricter emissions regulations can force carbon-intensive assets to shut down before the end of their useful life. A coal-fired power plant financed with a 25-year bank loan may become uneconomic in year 10, leaving massive unpaid debt on the lender’s books.</li>
+<li><strong>Obsolete business models (transition risk):</strong> Technological shifts and changing consumer preferences can wipe out borrower revenues. For example, a mid-sized manufacturer specializing in internal-combustion engine components faces shrinking demand as electric vehicles replace fuel-powered cars, pushing its credit rating downward.</li>
+<li><strong>Operational and liquidity risk:</strong> Extreme weather can flood bank branches, knock out ATMs and data centers, or disrupt payment networks. Simultaneously, depositors in disaster-hit regions may withdraw cash heavily, straining local liquidity.</li>
+</ul>
+<p>Because historical credit data does not contain future climate extremes or abrupt policy transitions, past-based PD and LGD models cannot capture these exposures. Banks must therefore rely on forward-looking <strong>scenario analysis and climate stress testing</strong>.</p>
+<p><strong>Leading climate-related disclosure frameworks and how they differ:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Framework</th>
+<th>Primary audience</th>
+<th>Materiality direction</th>
+<th>Scope and legal status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>TCFD</strong> (2017; disbanded Oct 2023)</td>
+<td>Investors and lenders</td>
+<td>Outside-in (how climate affects the firm)</td>
+<td>Climate only; four pillars (Governance, Strategy, Risk Management, Metrics &amp; Targets); voluntary framework whose monitoring transitioned to the ISSB</td>
+</tr>
+<tr class="even">
+<td><strong>IFRS S1 &amp; S2</strong> (ISSB, 2023)</td>
+<td>Investors and lenders</td>
+<td>Outside-in (financial materiality)</td>
+<td>Builds on TCFD’s four pillars but is a formal accounting-style standard; S1 covers general sustainability, S2 covers climate (including Scope 3 emissions and industry metrics)</td>
+</tr>
+<tr class="odd">
+<td><strong>GRI</strong> (Global Reporting Initiative)</td>
+<td>All stakeholders (public, NGOs, communities, workers)</td>
+<td>Inside-out (how the firm affects the world)</td>
+<td>Broad sustainability topics beyond climate; widely adopted global voluntary standard</td>
+</tr>
+<tr class="even">
+<td><strong>ESRS</strong> (European Union CSRD)</td>
+<td>Investors and all stakeholders</td>
+<td><strong>Double materiality</strong> (both outside-in and inside-out)</td>
+<td>Comprehensive sustainability and climate disclosures; <em>legally mandatory</em> for covered EU companies</td>
+</tr>
+<tr class="odd">
+<td><strong>TNFD</strong></td>
+<td>Investors and lenders</td>
+<td>Outside-in (plus nature dependencies/impacts)</td>
+<td>Focuses on biodiversity and nature-related risks rather than greenhouse-gas climate risk alone</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Indian regulatory context.</strong> In India, SEBI mandates the Business Responsibility and Sustainability Report (<strong>BRSR</strong>) for the top 1,000 listed companies by market capitalization. For banks specifically, the RBI released a draft disclosure framework on climate-related financial risks in February 2024 aligned closely with the TCFD/ISSB four-pillar structure.</p>
+<p><strong>The single clearest way to contrast them:</strong> <em>Direction of materiality.</em> TCFD and ISSB (IFRS S1/S2) ask how climate change affects the company’s cash flows and enterprise value. GRI asks how the company’s operations affect the environment and society. ESRS requires answering <em>both</em> questions (double materiality) under force of law.</p>
+</div></details>
+
+<details class="q" id="q13"><summary><b>Q13</b><span>A bank originated ₹3,500 Cr of unsecured personal loans in Q2 FY26. Are the analyst’s thoughts (a) interest is added and (b) it is the outstanding balance right or wrong?</span></summary><div class="a">
+<p><strong>Both of the analyst’s thoughts—(a) and (b)—are incorrect.</strong></p>
+<p><strong>What “originations” actually means.</strong> In lending analytics, <strong>originations</strong> measure the total principal amount of <em>new loans disbursed</em> during a specific reporting period. In India, FY26 runs from April 2025 to March 2026, so Q2 FY26 covers the three-month window from <strong>July 2025 to September 2025</strong>. Originations are strictly a <strong>flow</strong> metric—once a loan is disbursed during that quarter, it permanently counts toward Q2 FY26’s origination total.</p>
+<ul>
+<li><strong>Why thought (a) is incorrect:</strong> Future interest payments made by customers are <em>interest income</em> (revenue) earned by the bank over the life of the loan as compensation for lending money and taking credit risk. Interest is never added to the principal origination figure; ₹3,500 Cr represents only the principal disbursed to borrowers.</li>
+<li><strong>Why thought (b) is incorrect:</strong> The analyst is confusing a <strong>flow</strong> with a <strong>stock</strong>. The <em>outstanding balance</em> (Assets Under Management or loan book) is a snapshot measured at a single point in time (for instance, as of 30 September 2025). It includes loans originated in <em>earlier</em> quarters that have not yet been paid off, and it continuously decreases as borrowers repay principal (or as loans are written off). Originations, by contrast, capture only new disbursements during Q2 FY26 and never shrink when customers make repayments.</li>
+</ul>
+<p><strong>Concrete numerical example.</strong> Suppose all ₹3,500 Cr of loans were disbursed in July 2025, and by 30 September 2025 borrowers have repaid ₹400 Cr of principal (along with ₹100 Cr of interest). At the end of Q2 FY26, the bank’s reported originations for Q2 FY26 <strong>remain ₹3,500 Cr</strong>, the ₹100 Cr interest is recorded in the income statement (not in originations), and the remaining outstanding principal balance from those specific loans is approximately <strong>₹3,100 Cr</strong>.</p>
+</div></details>
+
+<details class="q" id="q14"><summary><b>Q14</b><span>Provision table for Jul-26 (1–29: 1%, 30–59: 15%, 60–89: 10%, 90–179: 100%). (a) Any anomaly? (b) Expression for the Jul-26 P&amp;L provision charge.</span></summary><div class="a">
+<p><strong>(a) Anomaly observed in the table.</strong> The most glaring anomaly is that the <strong>provision rate for the 60–89 DPD bucket (10%) is lower than the provision rate for the earlier 30–59 DPD bucket (15%).</strong> This is counterintuitive and violates basic credit-risk logic: provision rates should increase monotonically as a loan moves into later Days Past Due (DPD) buckets, because a borrower who is 60–89 days late has a much higher probability of ultimately defaulting (rolling into 90+ DPD / NPA) than a borrower who is only 30–59 days late. Assigning a lower reserve rate to a riskier bucket would understate credit risk and distort earnings.</p>
+<p>A secondary observation worth noting is that the table omits the <strong>0 DPD (current / standard asset) bucket</strong>. Under standard banking regulations and Expected Credit Loss frameworks, even completely current loans carry a small positive general or Stage 1 provision (because some fraction of currently healthy borrowers will inevitably default over the next 12 months).</p>
+<p><strong>(b) Expression for the P&amp;L provision charge for Jul-26.</strong> First, compute the required closing <em>provision stock</em> on the balance sheet at the end of July 2026 (P<sub>2</sub>) by summing the provisions across all four buckets:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>P</mi><mn>2</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>0.01</mn><msub><mi>B</mi><mn>1</mn></msub><mo>+</mo><mn>0.15</mn><msub><mi>B</mi><mn>2</mn></msub><mo>+</mo><mn>0.10</mn><msub><mi>B</mi><mn>3</mn></msub><mo>+</mo><mn>1.00</mn><msub><mi>B</mi><mn>4</mn></msub></mtd></mtr></mtable></semantics></math></div>
+<p>Because the opening provision stock at the end of June 2026 (P<sub>1</sub>) was <em>already</em> charged to the income statement in prior months, charging the entire stock P<sub>2</sub> again would double-count past losses. Assuming no write-offs occurred during July, the amount that enters the July 2026 Profit &amp; Loss statement is strictly the <strong>net change (delta) in provision stock</strong>:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">P&amp;L Provision Charge (Jul-26)</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub><mo>−</mo><msub><mi>P</mi><mn>1</mn></msub></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>(</mo><mn>0.01</mn><msub><mi>B</mi><mn>1</mn></msub><mo>+</mo><mn>0.15</mn><msub><mi>B</mi><mn>2</mn></msub><mo>+</mo><mn>0.10</mn><msub><mi>B</mi><mn>3</mn></msub><mo>+</mo><mn>1.00</mn><msub><mi>B</mi><mn>4</mn></msub><mo>)</mo><mo>−</mo><msub><mi>P</mi><mn>1</mn></msub></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Illustrative check and edge cases.</strong> Suppose B<sub>1</sub> = 100, B<sub>2</sub> = 40, B<sub>3</sub> = 20, and B<sub>4</sub> = 10. Then P<sub>2</sub> = 1 + 6 + 2 + 10 = 19. If June’s closing stock was P<sub>1</sub> = 15, then July’s P&amp;L provision expense is 19 − 15 = 4. If the calculated value is <em>negative</em> (meaning P<sub>2</sub> &lt; P<sub>1</sub> because loans cured or repaid), it represents a provision <em>write-back (release)</em> that increases profit. Finally, if any loans were written off directly against the provision reserve during July, those write-offs reduced P<sub>2</sub> without representing an improvement in credit quality, so the full accounting expression becomes <strong>P&amp;L Charge = (P<sub>2</sub> − P<sub>1</sub>) + Write-offs in Jul-26</strong>.</p>
+</div></details>
+
+<details class="q" id="q15"><summary><b>Q15</b><span>500 borrowers tested, 40 actually defaulted, 60 flagged as default, and 30 of those 60 actually defaulted. Construct the confusion matrix and state TP, FP, TN, and FN.</span></summary><div class="a">
+<p><strong>Yes, both the full confusion matrix and all four classification counts can be determined uniquely from the given information.</strong> Treating “default” as the positive class (1) and “no default” as the negative class (0), we deduce each cell directly from the row and column totals:</p>
+<ul>
+<li><strong>True Positives (TP = 30):</strong> The model flagged 60 borrowers as likely to default, and 30 of them actually defaulted. Thus, 30 actual defaulters were correctly caught.</li>
+<li><strong>False Negatives (FN = 10):</strong> There were 40 actual defaulters in total. Since the model correctly flagged 30 of them, the remaining 40 − 30 = <strong>10</strong> actual defaulters were missed (wrongly predicted as non-default).</li>
+<li><strong>False Positives (FP = 30):</strong> The model flagged 60 borrowers in total, of whom 30 actually defaulted. The remaining 60 − 30 = <strong>30</strong> flagged borrowers did <em>not</em> default—these are false alarms (good borrowers mistakenly rejected or scrutinized).</li>
+<li><strong>True Negatives (TN = 430):</strong> Out of 500 total borrowers, 500 − 40 = 460 did not default. Since 30 of those non-defaulters were falsely flagged (FP), the remaining 460 − 30 = <strong>430</strong> were correctly predicted as non-default. (Check: 30 + 10 + 30 + 430 = 500.)</li>
+</ul>
+<p><strong>(a) Complete Confusion Matrix:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Predicted Default (Positive)</th>
+<th>Predicted No Default (Negative)</th>
+<th>Row Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Actual Default (Positive)</strong></td>
+<td><strong>TP = 30</strong></td>
+<td><strong>FN = 10</strong></td>
+<td>40</td>
+</tr>
+<tr class="even">
+<td><strong>Actual No Default (Negative)</strong></td>
+<td><strong>FP = 30</strong></td>
+<td><strong>TN = 430</strong></td>
+<td>460</td>
+</tr>
+<tr class="odd">
+<td><strong>Column Total</strong></td>
+<td>60</td>
+<td>440</td>
+<td><strong>500</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>(b) Summary of the four cells:</strong> True Positives = <strong>30</strong>, False Positives = <strong>30</strong>, True Negatives = <strong>430</strong>, and False Negatives = <strong>10</strong>.</p>
+<p><strong>Diagnostic performance metrics (and the accuracy trap).</strong> Even though not explicitly required, computing these ratios demonstrates deep mastery of the matrix:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">TPR (Recall / Sensitivity)</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">TP</mi><mrow><mi class="t" mathvariant="normal">TP</mi><mo>+</mo><mi class="t" mathvariant="normal">FN</mi></mrow></mfrac><mo>=</mo><mfrac><mn>30</mn><mn>40</mn></mfrac><mo>=</mo><mn>75.0</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">FPR</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">FP</mi><mrow><mi class="t" mathvariant="normal">FP</mi><mo>+</mo><mi class="t" mathvariant="normal">TN</mi></mrow></mfrac><mo>=</mo><mfrac><mn>30</mn><mn>460</mn></mfrac><mo>≈</mo><mn>6.52</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Precision</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">TP</mi><mrow><mi class="t" mathvariant="normal">TP</mi><mo>+</mo><mi class="t" mathvariant="normal">FP</mi></mrow></mfrac><mo>=</mo><mfrac><mn>30</mn><mn>60</mn></mfrac><mo>=</mo><mn>50.0</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Accuracy</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mrow><mi class="t" mathvariant="normal">TP</mi><mo>+</mo><mi class="t" mathvariant="normal">TN</mi></mrow><mn>500</mn></mfrac><mo>=</mo><mfrac><mn>460</mn><mn>500</mn></mfrac><mo>=</mo><mn>92.0</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
+<p>Notice the classic <strong>class-imbalance trap</strong>: an accuracy of 92% sounds impressive, yet a completely useless model that predicts “no default” for every single borrower would also achieve 460 ÷ 500 = 92% accuracy while catching zero defaulters. That is why credit risk teams focus on TPR (75% of bad borrowers caught) and FPR (only 6.5% of good borrowers wrongly flagged), along with business costs: missing a defaulter (FN) usually costs far more in lost principal than turning away a good borrower (FP) costs in lost interest margin.</p>
+</div></details>
+
+<details class="q" id="q16"><summary><b>Q16</b><span>A bank wrote off ₹80 Cr. Given cumulative recovery rates over months 1–8, find monthly recoveries, when recoveries stop, and LGD.</span></summary><div class="a">
+<p><strong>Methodology for part (a).</strong> Because the table reports <em>cumulative</em> recovery rates (running totals from month 1 up to month t), the amount recovered specifically during month t equals the <em>incremental change</em> in the cumulative recovery rate multiplied by the original write-off amount of ₹80 Cr:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">Recovery</mi><mi>t</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>(</mo><msub><mi class="t" mathvariant="normal">CumRate</mi><mi>t</mi></msub><mo>−</mo><msub><mi class="t" mathvariant="normal">CumRate</mi><mrow><mi>t</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>)</mo><mo>×</mo><mi class="t" mathvariant="normal">₹80 Cr</mi></mtd></mtr></mtable></semantics></math></div>
+<p>For example, in Month 4, the cumulative rate jumps from 10% to 20%, an incremental recovery of 10%, which translates to 10% × ₹80 Cr = ₹8 Cr.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Month since write-off</th>
 <th>1</th>
 <th>2</th>
 <th>3</th>
@@ -2800,7 +3065,18 @@ Example: if ₹400 crore of principal is repaid by 30 September, originations st
 </thead>
 <tbody>
 <tr class="odd">
-<td>Change</td>
+<td>Cumulative recovery rate</td>
+<td>0%</td>
+<td>5%</td>
+<td>10%</td>
+<td>20%</td>
+<td>25%</td>
+<td>30%</td>
+<td>30%</td>
+<td>30%</td>
+</tr>
+<tr class="even">
+<td>Incremental recovery (%)</td>
 <td>0%</td>
 <td>5%</td>
 <td>5%</td>
@@ -2810,8 +3086,8 @@ Example: if ₹400 crore of principal is repaid by 30 September, originations st
 <td>0%</td>
 <td>0%</td>
 </tr>
-<tr class="even">
-<td>₹ Cr</td>
+<tr class="odd">
+<td><strong>Recovered in month (₹ Cr)</strong></td>
 <td><strong>0</strong></td>
 <td><strong>4</strong></td>
 <td><strong>4</strong></td>
@@ -2823,100 +3099,245 @@ Example: if ₹400 crore of principal is repaid by 30 September, originations st
 </tr>
 </tbody>
 </table></div>
-<p><strong>(b)</strong> Recoveries stop <strong>after month 6</strong>, where the cumulative rate stays at 30%.<br />
-<strong>(c)</strong></p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">LGD</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>−</mo><mn>30</mn><mi>%</mi><mo>=</mo><mn>70</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Lost</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>70</mn><mi>%</mi><mo>×</mo><mn>80</mn><mo>=</mo><mi class="t" mathvariant="normal">₹56 crore</mi></mtd></mtr></mtable></semantics></math></div>
-<p>(Not discounted for time; discounting would make LGD higher.)</p>
+<p>Checking the total: 0 + 4 + 4 + 8 + 4 + 4 + 0 + 0 = ₹24 Cr, which equals 30% × ₹80 Cr exactly.</p>
+<p><strong>(b) When recoveries stop.</strong> Recoveries stop <strong>after Month 6</strong>. The final positive cash inflow occurs in Month 6 (₹4 Cr, taking the cumulative total from 25% to 30%). During Months 7 and 8, the cumulative recovery rate remains completely flat at 30%, showing zero additional recoveries.</p>
+<p><strong>(c) Loss Given Default (LGD).</strong> Assuming no further recoveries after Month 8, the bank recovers 30% (₹24 Cr) of the ₹80 Cr write-off. Therefore, the unrecovered loss—the Loss Given Default—is:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">LGD</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>−</mo><mi class="t" mathvariant="normal">Recovery rate</mi><mo>=</mo><mn>1</mn><mo>−</mo><mn>30</mn><mi>%</mi><mo>=</mo><mn>70</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Rupee loss</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>70</mn><mi>%</mi><mo>×</mo><mn>80</mn><mo>=</mo><mi class="t" mathvariant="normal">₹56 Cr</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Practical caveat (economic vs accounting LGD).</strong> This 70% figure is the <em>nominal (undiscounted)</em> LGD. In economic risk modeling (Basel IRB and Ind AS 109), future recoveries received in Months 2 through 6 must be discounted back to the date of default using an appropriate discount rate (and direct collection costs must be subtracted). Because money received later is worth less than money received today, discounting always makes the true economic LGD slightly <em>higher</em> than 70%.</p>
 </div></details>
-<details class="q" id="q17"><summary><b>Q17</b><span>Implied recovery rate: EAD 1,000, PD 5%, ECL 30</span></summary><div class="a">
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">LGD</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">ECL</mi><mrow><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mrow></mfrac><mo>=</mo><mfrac><mn>30</mn><mrow><mn>0.05</mn><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn></mrow></mfrac><mo>=</mo><mfrac><mn>30</mn><mn>50</mn></mfrac><mo>=</mo><mn>60</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Recovery rate</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>−</mo><mn>60</mn><mi>%</mi><mo>=</mo><mn>40</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Answer: 40%.</strong></p>
+
+<details class="q" id="q17"><summary><b>Q17</b><span>A portfolio has EAD of ₹1,000 Cr, PD of 5%, and Expected Credit Loss of ₹30 Cr. What is the implied recovery rate?</span></summary><div class="a">
+<p><strong>The implied recovery rate is 40%.</strong></p>
+<p><strong>Step 1: Compute the expected defaulted exposure.</strong> Starting from ECL = PD × LGD × EAD, we first find how many rupees are expected to enter default:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>0.05</mn><mo>×</mo><mn>1</mn><mo>,</mo><mn>000</mn><mo>=</mo><mi class="t" mathvariant="normal">₹50 Cr</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Step 2: Solve for LGD.</strong> Since ₹30 Cr of that ₹50 Cr defaulted exposure is expected to be lost, the Loss Given Default is:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">LGD</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">ECL</mi><mrow><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mrow></mfrac><mo>=</mo><mfrac><mn>30</mn><mn>50</mn></mfrac><mo>=</mo><mn>0.60</mn><mo>=</mo><mn>60</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Step 3: Convert LGD into the recovery rate.</strong> This is a classic two-step exam trap—stopping at 60% answers the wrong question because the prompt specifically asks for the <em>recovery rate</em>, which is the complement of LGD:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Recovery rate</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>−</mo><mi class="t" mathvariant="normal">LGD</mi><mo>=</mo><mn>1</mn><mo>−</mo><mn>60</mn><mi>%</mi><mo>=</mo><mn>40</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Interpretation.</strong> Of the ₹50 Cr expected to default, the bank expects to lose ₹30 Cr (60%) and recover the remaining ₹20 Cr (40%) through collateral liquidation, guarantees, or collections.</p>
 </div></details>
-<details class="q" id="q18"><summary><b>Q18</b><span>Segments X and Y: who contributes more ECL, and is it riskier?</span></summary><div class="a">
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">ECL</mi><mi>X</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>400</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>50</mn><mi>%</mi><mo>=</mo><mi class="t" mathvariant="normal">₹4 crore</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">ECL</mi><mi>Y</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>100</mn><mo>×</mo><mn>10</mn><mi>%</mi><mo>×</mo><mn>80</mn><mi>%</mi><mo>=</mo><mi class="t" mathvariant="normal">₹8 crore</mi></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Y contributes more:</strong> two-thirds of the total.</p>
-<p><strong>Is Y riskier? Yes, but the ₹ECL alone does not prove it</strong>, since that also depends on size. The proof is in the rates:</p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">X:</mi><mspace width="1.0em"></mspace><mfrac><mn>4</mn><mn>400</mn></mfrac></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mi>%</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Y:</mi><mspace width="1.0em"></mspace><mfrac><mn>8</mn><mn>100</mn></mfrac></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>8</mn><mi>%</mi></mtd></mtr></mtable></semantics></math></div>
-<p>Y also has the higher PD (10% against 2%) and LGD (80% against 50%). If X were ten times larger, its ECL would be ₹40 crore, well above Y’s, yet it would still be the safer segment.</p>
+
+<details class="q" id="q18"><summary><b>Q18</b><span>Segment X (EAD ₹400 Cr, PD 2%, LGD 50%) vs Segment Y (EAD ₹100 Cr, PD 10%, LGD 80%): which contributes more to ECL, and is it riskier?</span></summary><div class="a">
+<p><strong>Segment Y contributes more to Expected Credit Loss (₹8 Cr vs ₹4 Cr, or two-thirds of the ₹12 Cr total), and Segment Y also has higher credit risk. However, it is crucial to understand that Segment Y’s larger rupee ECL alone does <em>not</em> prove it is riskier.</strong></p>
+<p><strong>Step 1: Compute Expected Credit Loss for each segment.</strong></p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">ECL</mi><mi>X</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>400</mn><mo>×</mo><mn>2</mn><mi>%</mi><mo>×</mo><mn>50</mn><mi>%</mi><mo>=</mo><mn>400</mn><mo>×</mo><mn>0.01</mn><mo>=</mo><mi class="t" mathvariant="normal">₹4 Cr</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">ECL</mi><mi>Y</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>100</mn><mo>×</mo><mn>10</mn><mi>%</mi><mo>×</mo><mn>80</mn><mi>%</mi><mo>=</mo><mn>100</mn><mo>×</mo><mn>0.08</mn><mo>=</mo><mi class="t" mathvariant="normal">₹8 Cr</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mi class="t" mathvariant="normal">ECL</mi><mrow><mi class="t" mathvariant="normal">Total</mi></mrow></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>=</mo><mi class="t" mathvariant="normal">₹12 Cr</mi></mtd></mtr></mtable></semantics></math></div>
+<p>Although Segment Y is only one-quarter the size of Segment X (₹100 Cr vs ₹400 Cr), it generates double the expected loss (₹8 Cr vs ₹4 Cr, representing 8 ÷ 12 = 66.7% of total bank ECL).</p>
+<p><strong>Step 2: Justify why Segment Y is riskier (separating size from risk).</strong> Rupee ECL mixes two distinct things: <em>portfolio size</em> (EAD) and <em>intrinsic credit riskiness</em> (PD and LGD). Therefore, to compare riskiness fairly, we normalize by EAD and compute the Expected Loss rate (EL rate = PD × LGD):</p>
+<ul>
+<li><strong>Segment X expected loss rate:</strong> 2% × 50% = <strong>1.0%</strong> (₹1 expected loss per ₹100 lent).</li>
+<li><strong>Segment Y expected loss rate:</strong> 10% × 80% = <strong>8.0%</strong> (₹8 expected loss per ₹100 lent).</li>
+</ul>
+<p>Segment Y is <strong>eight times riskier per rupee lent</strong> than Segment X. It carries both a much higher likelihood of default (PD of 10% vs 2%) and a much greater severity upon default (LGD of 80% vs 50%). To see why raw rupee ECL cannot prove riskiness on its own, imagine scaling Segment X up tenfold to ₹4,000 Cr while leaving its PD and LGD unchanged. Its ECL would jump to ₹40 Cr—five times larger than Segment Y’s ₹8 Cr—yet Segment X would still remain the far safer portfolio per rupee of exposure.</p>
 </div></details>
-<details class="q" id="q19"><summary><b>Q19</b><span>Portfolio size from capital 60, risk weight 100%, ratio 12%</span></summary><div class="a">
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">RWA</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">Capital</mi><mi class="t" mathvariant="normal">Ratio</mi></mfrac><mo>=</mo><mfrac><mn>60</mn><mn>0.12</mn></mfrac><mo>=</mo><mi class="t" mathvariant="normal">₹500 crore</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Exposure</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">RWA</mi><mi class="t" mathvariant="normal">Risk weight</mi></mfrac><mo>=</mo><mfrac><mn>500</mn><mn>1.00</mn></mfrac><mo>=</mo><mi class="t" mathvariant="normal">₹500 crore</mi></mtd></mtr></mtable></semantics></math></div>
-<p><strong>Check:</strong> 500 × 100% × 12% = 60.</p>
+
+<details class="q" id="q19"><summary><b>Q19</b><span>A bank’s capital requirement on a portfolio is ₹60 Cr, the risk weight is 100%, and total capital is 12% of RWA. What is the size of the portfolio?</span></summary><div class="a">
+<p><strong>The size (exposure) of the portfolio is ₹500 Cr.</strong></p>
+<p><strong>The Basel regulatory capital chain.</strong> Going forward, banks convert loan exposure into minimum required capital in two steps: first multiply exposure by the regulatory risk weight to get Risk-Weighted Assets (RWA), then multiply RWA by the required capital adequacy ratio:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Capital</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi class="t" mathvariant="normal">Exposure</mi><mo>×</mo><mi class="t" mathvariant="normal">Risk weight</mi><mo>×</mo><mi class="t" mathvariant="normal">Capital ratio</mi></mtd></mtr></mtable></semantics></math></div>
+<p>Because this question gives us the capital requirement (₹60 Cr) and asks for the portfolio size (exposure), we simply reverse both steps.</p>
+<p><strong>Step 1: Work back from required capital to Risk-Weighted Assets (RWA).</strong></p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">RWA</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">Capital</mi><mi class="t" mathvariant="normal">Capital ratio</mi></mfrac><mo>=</mo><mfrac><mn>60</mn><mn>0.12</mn></mfrac><mo>=</mo><mi class="t" mathvariant="normal">₹500 Cr</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Step 2: Work back from RWA to portfolio exposure using the risk weight.</strong> Never skip this step! If the risk weight were anything other than 100%, RWA and exposure would be different numbers. Here, the risk weight is 100% (1.00), so:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Exposure</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mfrac><mi class="t" mathvariant="normal">RWA</mi><mi class="t" mathvariant="normal">Risk weight</mi></mfrac><mo>=</mo><mfrac><mn>500</mn><mn>1.00</mn></mfrac><mo>=</mo><mi class="t" mathvariant="normal">₹500 Cr</mi></mtd></mtr></mtable></semantics></math></div>
+<p><strong>Forward check:</strong> ₹500 Cr × 100% = ₹500 Cr RWA, and 12% × ₹500 Cr = ₹60 Cr capital, which matches the question exactly. (By contrast, if the risk weight had been 50%, ₹500 Cr of RWA would correspond to a ₹1,000 Cr loan portfolio.)</p>
 </div></details>
-<details class="q" id="q20"><summary><b>Q20</b><span>Home loans against personal loans: RWA and capital</span></summary><div class="a">
+
+<details class="q" id="q20"><summary><b>Q20</b><span>Home loans (₹1,000 Cr, RW 50%) vs unsecured personal loans (₹400 Cr, RW 125%) at a 10% capital ratio. Compute RWA, capital, and capital per ₹100 lent.</span></summary><div class="a">
+<p><strong>(a) RWA and capital requirement for each portfolio and for the bank as a whole.</strong> For each segment, RWA = Exposure × Risk weight, and Capital = RWA × 10%:</p>
 <div class="tw"><table>
 <thead>
 <tr class="header">
-<th></th>
-<th>Exposure</th>
-<th>Weight</th>
-<th>RWA</th>
-<th>Capital (10%)</th>
-<th>Per ₹100 lent</th>
+<th>Portfolio</th>
+<th>Exposure (₹ Cr)</th>
+<th>Risk weight</th>
+<th>RWA (₹ Cr)</th>
+<th>Capital at 10% (₹ Cr)</th>
+<th>Capital per ₹100 lent</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Home loans</td>
+<td><strong>Home loans</strong></td>
 <td>1,000</td>
 <td>50%</td>
-<td>500</td>
+<td><strong>500</strong></td>
 <td><strong>50</strong></td>
-<td>₹5.0</td>
+<td><strong>₹5.00</strong></td>
 </tr>
 <tr class="even">
-<td>Personal loans</td>
+<td><strong>Unsecured personal loans</strong></td>
 <td>400</td>
 <td>125%</td>
-<td>500</td>
+<td><strong>500</strong></td>
 <td><strong>50</strong></td>
-<td><strong>₹12.5</strong></td>
+<td><strong>₹12.50</strong></td>
 </tr>
 <tr class="odd">
-<td>Bank</td>
-<td>1,400</td>
-<td></td>
+<td><strong>Total bank</strong></td>
+<td><strong>1,400</strong></td>
+<td><em>71.4% (blended)</em></td>
 <td><strong>1,000</strong></td>
 <td><strong>100</strong></td>
-<td>₹7.1</td>
+<td><strong>₹7.14</strong></td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>(b)</strong> Personal loans need 2.5 times more capital per ₹100. They have no collateral, so LGD is high. Total capital is the same only because the home loan book is 2.5 times larger.</p>
+<p>Checking each line item: Home loans produce 1,000 × 50% = ₹500 Cr of RWA and require 10% × 500 = ₹50 Cr of capital. Unsecured personal loans produce 400 × 125% = ₹500 Cr of RWA and also require 10% × 500 = ₹50 Cr of capital. Combining both portfolios gives total bank exposure of ₹1,400 Cr, total RWA of ₹1,000 Cr, and total capital required of ₹100 Cr.</p>
+<p><strong>(b) Which portfolio needs more capital per ₹100 lent?</strong> <strong>Unsecured personal loans require far more capital: ₹12.50 for every ₹100 lent, compared with only ₹5.00 for every ₹100 of home loans.</strong> That is 2.5 times more capital per rupee (125% ÷ 50% = 2.5). The economic reason is straightforward: home loans are backed by real-estate collateral, which significantly reduces Loss Given Default (LGD) and loss volatility during downturns. Unsecured personal loans carry no collateral, so lenders face much higher loss rates and tail risk in recessions. Regulators therefore assign a higher risk weight to ensure banks fund unsecured books with substantially more equity capital. Note that the two portfolios require the exact same <em>total</em> capital (₹50 Cr each) only because the home loan book is 2.5 times larger than the personal loan book (₹1,000 Cr vs ₹400 Cr).</p>
 </div></details>
-<details class="q" id="q21"><summary><b>Q21</b><span>Expected and unexpected loss; Merton–Vasicek; which portfolio needs more capital?</span></summary><div class="a">
-<p><strong>(a)</strong></p>
-<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">EL</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">LGD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">UL</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mrow><mo stretchy="true" form="prefix" lspace="0" rspace="0">(</mo><mi class="t" mathvariant="normal">Worst-case PD</mi><mo>−</mo><mi class="t" mathvariant="normal">PD</mi><mo stretchy="true" form="postfix" lspace="0" rspace="0">)</mo></mrow><mo>×</mo><mi class="t" mathvariant="normal">LGD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mtd></mtr></mtable></semantics></math></div>
-<p>Expected loss is the average loss in a normal year. It is predictable, so it is covered by provisions and built into the interest rate. Unexpected loss is the extra loss in a severe year. It is covered by capital.<br />
-<strong>(b)</strong> It predicts the <strong>worst-case (stressed) PD</strong> of a portfolio at a very high confidence level, 99.9%, from its average PD and its asset correlation. In other words: what share of borrowers would default in a 1-in-1,000-year economy? It does not predict individual defaults.<br />
-<strong>(c)</strong> <strong>Portfolio X (15%).</strong> Correlation measures how far borrowers depend on the same economy. When it is high, a recession hits them together, so worst-case PD is further above average PD, and unexpected loss is larger. Expected loss is the same for both. Illustration with PD 5%: worst-case PD is about 31% for X and 15% for Y.</p>
+
+<details class="q" id="q21"><summary><b>Q21</b><span>(a) Expected vs unexpected credit loss; (b) what Merton–Vasicek predicts; (c) Portfolio X (15% correlation) vs Portfolio Y (4% correlation).</span></summary><div class="a">
+<p><strong>(a) Difference between expected and unexpected credit loss.</strong></p>
+<ul>
+<li><strong>Expected Loss (EL)</strong> is the average credit loss the bank anticipates experiencing in a normal year:
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">EL</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi class="t" mathvariant="normal">PD</mi><mo>×</mo><mi class="t" mathvariant="normal">LGD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mtd></mtr></mtable></semantics></math></div>
+Because EL is predictable over time, banks treat it as a normal cost of doing business: it is priced directly into the interest rate charged to borrowers and covered on the balance sheet by <strong>loan-loss provisions</strong>.</li>
+<li><strong>Unexpected Loss (UL)</strong> is the additional loss above EL that strikes during an unusually severe economic downturn (often measured at a 99.9% confidence level):
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">UL</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo>(</mo><mi class="t" mathvariant="normal">Worst-case PD</mi><mo>−</mo><mi class="t" mathvariant="normal">PD</mi><mo>)</mo><mo>×</mo><mi class="t" mathvariant="normal">LGD</mi><mo>×</mo><mi class="t" mathvariant="normal">EAD</mi></mtd></mtr></mtable></semantics></math></div>
+Because UL occurs rarely and cannot be fully predicted in timing, it cannot be absorbed by ordinary annual provisions alone. Instead, UL is absorbed by <strong>equity / regulatory capital</strong>, which acts as the bank’s shock absorber against insolvency.</li>
+</ul>
+<p><strong>(b) What the Merton–Vasicek model predicts.</strong> The Merton–Vasicek asymptotic single risk factor (ASRF) model predicts the <strong>worst-case (stressed) Probability of Default of a diversified credit portfolio at an extreme confidence level (99.9%)</strong>, given only two inputs: the portfolio’s long-run average PD and its asset correlation (ρ) with a single systemic macroeconomic factor. In plain English, it answers: <em>“In a severe 1-in-1,000-year recession, what fraction of borrowers in this portfolio would default simultaneously?”</em> Notice that it predicts a portfolio-level tail default rate, not which specific individual borrower will default.</p>
+<p><strong>(c) Which portfolio needs more capital, and why?</strong> <strong>Portfolio X (15% correlation) needs significantly more regulatory capital than Portfolio Y (4% correlation).</strong> Because both portfolios have identical PD, LGD, and EAD, they have the exact same <em>Expected Loss</em> (EL). However, asset correlation measures how strongly borrowers’ fortunes rise and fall together with the broader economy. When correlation is high (15% vs 4%), a downturn hits borrowers across Portfolio X at the same time, producing waves of clustered defaults. This fattens the tail of the loss distribution and pushes the 99.9% worst-case PD much higher above the average PD—widening Unexpected Loss and therefore requiring more capital. As an illustration from the Basel formula, if both portfolios had an average PD of 5%, a 15% correlation pushes the 99.9% worst-case PD to roughly 31%, whereas a 4% correlation produces a much milder stressed PD of roughly 15%.</p>
 </div></details>
-<details class="q" id="q22"><summary><b>Q22</b><span>COSO ERM with RCSA, on any finance example</span></summary><div class="a">
-<p>Use the app-based personal loan example in <a href="#c20">Chapter 20</a>, which is written as a full answer. Structure:<br />
-1. One line of context: a bank growing unsecured app loans from ₹500 crore to ₹900 crore.<br />
-2. The five components, one <em>specific</em> action each: bonuses tied to repayment; appetite of 30+ DPD below 3%; RCSA; vintage review at MOB 3; KRI dashboard to the board.<br />
-3. The RCSA table, inside Performance: at least two risks, with inherent score, controls, residual score, comparison with appetite, action, owner, date. Show <strong>one within appetite and one not</strong>.<br />
-4. Close: COSO is the full system; RCSA is the tool that finds and sizes the risks within it.</p>
+
+<details class="q" id="q22"><summary><b>Q22</b><span>Select any example from the world of finance and demonstrate the application of the COSO ERM framework, including the application of RCSA.</span></summary><div class="a">
+<p><strong>Setting the context.</strong> This answer uses a realistic Indian banking example: a <strong>mid-sized private bank scaling its unsecured personal loan portfolio delivered through a mobile app from ₹500 Cr to ₹900 Cr</strong> over 18 months. Note the important framework distinction right at the start: COSO published two different five-component frameworks—<em>Internal Control</em> (2013) and <em>Enterprise Risk Management: Integrating with Strategy and Performance</em> (2017). This answer applies the broader <strong>COSO ERM (2017)</strong> framework, which integrates risk directly into strategy-setting and performance across 5 components and 20 principles.</p>
+<p><strong>Step 1: Applying all five COSO ERM (2017) components.</strong></p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>COSO ERM component</th>
+<th>Specific application to the app-based personal loan bank</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Governance and Culture</strong><br>(Principles 1–5)</td>
+<td>The Board’s Risk Management Committee approves the digital lending product and defines clear accountability across the Three Lines of Defence (business owns risk, risk/compliance challenges, internal audit verifies independently). Crucially, sales and underwriting incentives are redesigned so bonuses depend on 12-month repayment quality—not purely on loan disbursement volume—preventing the distorted incentives seen in cases like Wells Fargo.</td>
+</tr>
+<tr class="even">
+<td><strong>2. Strategy and Objective-Setting</strong><br>(Principles 6–9)</td>
+<td>The strategic objective is to grow the unsecured app loan book from ₹500 Cr to ₹900 Cr while preserving profitability. Management evaluates an alternative strategy (growing through secured loans instead) and formalizes a quantitative <strong>risk appetite</strong> before scaling: 30+ DPD must stay below 3%, credit cost below 2.5%, and mobile app downtime under 2 hours per month.</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Performance</strong><br>(Principles 10–14)</td>
+<td>The bank conducts a Risk and Control Self-Assessment (RCSA, shown below) to identify, assess, prioritize, and respond to key risks (avoid, reduce, share, accept, or pursue). It then takes a <strong>portfolio view</strong> of interacting risks—for example, recognizing that a surge in identity fraud occurring during the same festival week as a mobile app outage would compound financial and customer-trust losses simultaneously.</td>
+</tr>
+<tr class="even">
+<td><strong>4. Review and Revision</strong><br>(Principles 15–17)</td>
+<td>Credit teams review vintage delinquency curves monthly. If a newly acquired cohort exhibits rising 30+ DPD at MOB 3 compared with earlier cohorts, underwriting cut-offs are tightened immediately. The bank also triggers a full risk reassessment whenever there is a substantial change—such as RBI raising risk weights on unsecured retail loans or a major upgrade to the mobile app architecture.</td>
+</tr>
+<tr class="odd">
+<td><strong>5. Information, Communication and Reporting</strong><br>(Principles 18–20)</td>
+<td>An automated Key Risk Indicator (KRI) dashboard tracks early warnings (such as share of loans with failed income verification, bureau score drift, and app error rates). Reports flow weekly to senior management and quarterly to the Board, with named escalation owners required to act whenever any metric breaches its trigger limit.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Step 2: Demonstrating RCSA inside COSO’s “Performance” component.</strong> A Risk and Control Self-Assessment (RCSA) is the hands-on workshop where the people who run a process map what can go wrong, score <em>inherent risk</em> (before controls) as Likelihood (1–5) × Impact (1–5), evaluate existing controls, compute <em>residual risk</em> (after controls), and compare residual risk against the bank’s stated risk appetite (here, a target score of <strong>6 or less</strong>):</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Key risk</th>
+<th>Inherent risk<br>(L × I)</th>
+<th>Existing key controls</th>
+<th>Control rating</th>
+<th>Residual risk<br>(L × I)</th>
+<th>Within appetite (≤ 6)?</th>
+<th>Action plan, owner &amp; deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Forged income documents</strong></td>
+<td>4 × 4 = <strong>16</strong></td>
+<td>Automated bank-statement verification via Account Aggregator plus credit bureau check</td>
+<td>Good</td>
+<td>2 × 3 = <strong>6</strong></td>
+<td><strong>Yes</strong></td>
+<td>No new control required; monitor monthly KRI exception rate.</td>
+</tr>
+<tr class="even">
+<td><strong>Loan stacking</strong> (multiple loans taken simultaneously)</td>
+<td>4 × 3 = <strong>12</strong></td>
+<td>Single credit bureau pull at initial application only</td>
+<td>Weak</td>
+<td>3 × 3 = <strong>9</strong></td>
+<td><strong>No (above 6)</strong></td>
+<td>Add a second automated bureau pull immediately prior to disbursement. Owner: Head of Underwriting. Due: 60 days.</td>
+</tr>
+<tr class="odd">
+<td><strong>Mobile app outage</strong></td>
+<td>3 × 4 = <strong>12</strong></td>
+<td>Redundant backup server tested twice a year</td>
+<td>Good</td>
+<td>1 × 4 = <strong>4</strong></td>
+<td><strong>Yes</strong></td>
+<td>Continue semi-annual failover drills and monitor uptime KRI.</td>
+</tr>
+<tr class="even">
+<td><strong>Mis-selling by third-party agents</strong></td>
+<td>3 × 4 = <strong>12</strong></td>
+<td>Recorded sales calls, sampled manually each month</td>
+<td>Moderate</td>
+<td>2 × 4 = <strong>8</strong></td>
+<td><strong>No (above 6)</strong></td>
+<td>Increase call-sampling coverage and introduce commission clawbacks for confirmed breaches. Owner: Head of Distribution. Due: 90 days.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Addressing RCSA’s inherent weakness.</strong> Because “self-assessment” means business teams effectively mark their own homework, scores can be overly optimistic. To keep the RCSA honest, the bank pairs it with independent challenge from the second line (risk and compliance), testing by the third line (internal audit), and continuous tracking of real loss events and KRIs between annual workshops. (You can also refer to the visual risk heatmap in <a href="#c20">Chapter 20</a>.)</p>
+<p><strong>Concluding synthesis.</strong> COSO ERM tells the bank <em>what</em> a complete, strategy-aligned risk management system must contain, while RCSA is <em>how</em> a core piece of it—finding, scoring, and controlling operational and credit-process risks—gets executed on the ground.</p>
 </div></details>
-<details class="q" id="q23"><summary><b>Q23</b><span>Two real events showing risks interlinking</span></summary><div class="a">
-<p><strong>1. Silicon Valley Bank, March 2023: market → liquidity.</strong> Deposits from start-ups were invested in long-dated bonds. Rates rose in 2022–23 and the bonds lost value (<em>interest rate risk</em>). When depositors withdrew, SVB had to sell at a loss of about $1.8 billion. The news set off withdrawal requests of about $42 billion in a day or two (<em>liquidity risk</em>), and the bank was closed. Link: the market loss stayed on paper until liquidity needs made it real.<br />
-<strong>2. US subprime, 2007–08: credit → market → liquidity.</strong> Weak lending led to mass defaults (<em>credit risk</em>). Securities built on those loans collapsed in price worldwide (<em>market risk</em>). Banks no longer trusted each other and stopped lending, so Lehman could not fund itself (<em>liquidity risk</em>).<br />
-Alternative: Wells Fargo, <em>operational</em> (fake accounts, bad incentives) → <em>reputational</em> and legal.</p>
+
+<details class="q" id="q23"><summary><b>Q23</b><span>Select any two actual events from the world of finance that show the interlinkage between two or more types of risk. Explain the specific risks involved.</span></summary><div class="a">
+<p>In real financial crises, risks almost never stay neatly confined to a single textbook category. Instead, a failure in one risk type triggers a domino effect into others. Below are two landmark events that demonstrate this interlinkage clearly, followed by a brief third example for extra breadth.</p>
+<p><strong>Event 1: Silicon Valley Bank (March 2023) — Market (Interest-Rate) Risk → Liquidity Risk → Insolvency.</strong></p>
+<ul>
+<li><strong>The setup:</strong> During the 2020–2021 tech boom, start-up deposits surged into Silicon Valley Bank (SVB). SVB invested a large portion of these short-term, uninsured deposits into long-dated, fixed-rate US Treasury and agency mortgage-backed securities.</li>
+<li><strong>Stage 1 — Interest-rate (market) risk:</strong> When the Federal Reserve hiked interest rates rapidly in 2022–2023 to fight inflation, bond prices fell sharply (bond prices move inversely to interest rates). Because SVB classified many bonds as held-to-maturity, those massive mark-to-market losses stayed hidden on paper rather than immediately hitting reported capital.</li>
+<li><strong>Stage 2 — Liquidity risk (and the link):</strong> As venture-capital funding slowed, start-ups began drawing down their deposits to pay operating expenses. To raise cash, SVB was forced to sell a chunk of its depressed bond portfolio, locking in a realized loss of roughly $1.8 billion. That announcement scared depositors into questioning SVB’s solvency. Fueled by social media and a concentrated depositor base, customers requested roughly $42 billion in withdrawals in a single day—a classic bank run. The market loss stayed harmless on paper <em>only until</em> liquidity needs forced SVB to realize it, and realizing it instantly triggered a fatal liquidity crisis. Regulators shut the bank down within 48 hours.</li>
+</ul>
+<p><strong>Event 2: US Subprime Mortgage Crisis (2007–2008) — Credit Risk → Market Risk → Liquidity Risk (Systemic).</strong></p>
+<ul>
+<li><strong>Stage 1 — Credit risk:</strong> US lenders issued large volumes of mortgage loans to weak (“subprime”) borrowers on aggressive terms, expecting rising house prices to refinance them out of trouble. When housing prices stalled and interest rates reset higher, borrowers began defaulting en masse—a pure credit risk failure.</li>
+<li><strong>Stage 2 — Market risk:</strong> Wall Street had packaged those mortgages into complex tradable securities (MBS and CDOs) sold globally to banks, insurers, and funds. As defaults mounted, the market prices of these securities collapsed worldwide—turning localized borrower credit risk into severe global market losses.</li>
+<li><strong>Stage 3 — Liquidity risk:</strong> Because no bank knew how much toxic subprime paper sat on its rivals’ balance sheets, institutions stopped trusting each other and froze interbank lending. Wholesale funding markets evaporated overnight, forcing major institutions like Lehman Brothers into bankruptcy because they could no longer roll over short-term debt to fund daily operations.</li>
+</ul>
+<p><strong>Optional bonus example — Wells Fargo fake-accounts scandal (2016):</strong> Aggressive sales targets caused employees to open millions of unauthorized customer accounts (<strong>operational risk</strong> — people and internal process failure). When exposed, this escalated into billions of dollars in regulatory fines and lawsuits (<strong>legal and compliance risk</strong>) and lasting loss of customer trust, regulatory growth caps, and management turnover (<strong>reputational and strategic risk</strong>).</p>
 </div></details>
-<details class="q" id="q24"><summary><b>Q24</b><span>Why linear regression does not suit a binary outcome</span></summary><div class="a">
+
+<details class="q" id="q24"><summary><b>Q24</b><span>Explain conceptually why linear regression (OLS) is not suitable for predicting a dependent variable whose outcome is binary.</span></summary><div class="a">
+<p>When predicting a binary outcome—such as default (Y = 1) versus no default (Y = 0)—fitting a straight line with Ordinary Least Squares (OLS) creates three fundamental conceptual and statistical problems:</p>
 <ol type="1">
-<li><strong>Impossible predictions.</strong> A line has no limits, so it gives probabilities below 0 or above 1. In class, DIR 0.51 gave −0.015.</li>
-<li><strong>Wrong shape.</strong> It assumes the same effect everywhere. Real default risk is S-shaped: extra debt matters most to a borderline borrower, and little to one who is very safe or already failing.</li>
-<li><strong>Broken assumptions.</strong> With Y only 0 or 1, errors can take only two values at each X, so they are not normal, and their variance p(1 − p) changes with X. Standard errors and tests become unreliable.</li>
+<li><strong>Impossible probability predictions outside [0, 1].</strong> A probability must always lie between 0 (impossible) and 1 (certain). However, a linear equation Ŷ = a + bX stretches infinitely upward and downward with no natural boundary. For sufficiently high or low values of an explanatory variable (such as Debt-to-Income Ratio or credit score), OLS predicts nonsensical probabilities below 0% or above 100%. For example, in our class exercise, the linear regression equation predicted a negative probability of default (−0.015, or −1.5%) at a Debt-to-Income Ratio of 0.51—an impossible value.</li>
+<li><strong>Wrong functional shape (constant marginal effect).</strong> A straight line assumes that a one-unit increase in the predictor changes default probability by the <em>exact same amount</em> everywhere. In reality, default risk follows an <strong>S-shaped (sigmoid) curve</strong>. Going from a tiny debt ratio to a slightly higher one barely moves default probability (a very safe borrower stays very safe). Going from a stressed borrower to a slightly more stressed one barely moves it either (an already near-certain default stays near 100%). The biggest jump in default risk happens in the middle, among borderline borrowers—precisely where a straight line fails to capture the curvature.</li>
+<li><strong>Broken OLS statistical assumptions (non-normal, heteroskedastic errors).</strong> Because the true outcome Y can take only two values (0 or 1), the residual error ε = Y − Ŷ at any given X can take only two discrete values: 1 − p(X) or −p(X). This breaks two core OLS assumptions:
+<ul>
+<li><em>Non-normality:</em> A two-point error distribution is strongly non-normal, even when samples are moderately sized.</li>
+<li><em>Heteroskedasticity:</em> The variance of a Bernoulli outcome is p(X)[1 − p(X)], which depends directly on X (it is largest when p = 0.5 and shrinks toward zero as p approaches 0 or 1). Because error variance is not constant across borrowers, OLS standard errors, t-statistics, p-values, and confidence intervals become unreliable.</li>
+</ul>
+</li>
 </ol>
-<p><strong>Fix:</strong> logistic regression. It models the log-odds, ln[p/(1 − p)] = a + bX, which keeps p between 0 and 1, and is fitted by maximum likelihood.</p>
+<p><strong>The proper solution: logistic regression.</strong> Instead of modeling probability p directly as a straight line, logistic regression models the <strong>log-odds (logit)</strong> as a linear function of the predictors:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mo>ln</mo><mrow><mo stretchy="true" form="prefix" lspace="0" rspace="0">(</mo><mfrac><mi>p</mi><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow></mfrac><mo stretchy="true" form="postfix" lspace="0" rspace="0">)</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>X</mi><mspace width="1.2em"></mspace><mo>⟺</mo><mspace width="1.2em"></mspace><mi>p</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>X</mi><mo>)</mo></mrow></msup></mrow></mfrac></mtd></mtr></mtable></semantics></math></div>
+<p>The logistic transformation automatically squeezes every predicted probability smoothly between 0 and 1, produces the realistic S-shaped response curve, and is estimated by <strong>Maximum Likelihood Estimation (MLE)</strong> rather than minimizing squared vertical residuals.</p>
 </div></details>
-<details class="q" id="q25"><summary><b>Q25</b><span>Vintage table: MOB, extraction month, impossible cell, account count</span></summary><div class="a">
-<p><strong>(a)</strong> Aug-25 is MOB 0, so MOB 3 = <strong>November 2025</strong>.<br />
-<strong>(b)</strong> Jul-25 at MOB 6 = January 2026; Aug-25 at MOB 5 = January 2026. <strong>January 2026.</strong><br />
-<strong>(c)</strong> <strong>Sep-25 at MOB 5 (3.0%).</strong> That is February 2026, after the extraction. In January 2026 this vintage was only at MOB 4.<br />
-<strong>(d)</strong> 3.0% × 400 = <strong>12 accounts</strong>.</p>
+
+<details class="q" id="q25"><summary><b>Q25</b><span>Vintage table (Jul-25, Aug-25, Sep-25; MOB 0 = acquisition month): find MOB 3 calendar month, extraction month, impossible cell, and Aug-25 MOB 4 count.</span></summary><div class="a">
+<p><strong>Fundamental rule for Months on Book (MOB).</strong> The problem states that <strong>MOB 0 is the calendar month of acquisition</strong>. Therefore, to find the calendar month corresponding to any MOB number, simply count forward that many months from the vintage’s origination month.</p>
+<p><strong>(a) Calendar month when the Aug-25 vintage reached MOB 3.</strong> Counting forward from August 2025: MOB 0 = August 2025, MOB 1 = September 2025, MOB 2 = October 2025, and <strong>MOB 3 = November 2025</strong>.</p>
+<p><strong>(b) Data extraction month (using only the Jul-25 and Aug-25 rows).</strong> A vintage table stops reporting for every cohort in the same single calendar month—the month the data snapshot was pulled (extracted). Checking the rightmost populated cell in each valid row:</p>
+<ul>
+<li>The <strong>Jul-25 vintage</strong> ends at <strong>MOB 6</strong>. Counting six months forward from July 2025 gives: Jul (0) → Aug (1) → Sep (2) → Oct (3) → Nov (4) → Dec (5) → <strong>January 2026 (6)</strong>.</li>
+<li>The <strong>Aug-25 vintage</strong> ends at <strong>MOB 5</strong>. Counting five months forward from August 2025 gives: Aug (0) → Sep (1) → Oct (2) → Nov (3) → Dec (4) → <strong>January 2026 (5)</strong>.</li>
+</ul>
+<p>Both rows agree perfectly: the data was extracted as of <strong>January 2026</strong>.</p>
+<p><strong>(c) Identify the impossible data point in Table 2 and explain why.</strong> The impossible cell is the <strong>Sep-25 vintage at MOB 5 (reported as 3.0%)</strong>. Because the data was extracted in January 2026, let us count the age of the Sep-25 cohort at that extraction date: Sep-25 (MOB 0) → Oct-25 (MOB 1) → Nov-25 (MOB 2) → Dec-25 (MOB 3) → <strong>Jan-26 (MOB 4)</strong>. Therefore, as of January 2026, MOB 5 for the Sep-25 vintage falls in <strong>February 2026</strong>—one month in the future relative to the extraction date. That cell cannot exist yet and reflects either a data-entry error, formula drag error, or a misalignment across reporting months. (In a clean triangular vintage table, each newer monthly cohort must always have one fewer populated column than the cohort above it: Jul-25 has 7 columns, Aug-25 has 6 columns, so Sep-25 should have only 5 columns ending at MOB 4.)</p>
+<p><strong>(d) Number of Aug-25 accounts that were 30+ DPD at MOB 4.</strong> From Table 1, the Aug-25 vintage acquired <strong>400 accounts</strong>. From Table 2, the 30+ DPD rate for Aug-25 at MOB 4 is <strong>3.0%</strong>. Multiplying the rate by the vintage’s initial account count gives:</p>
+<div class="m"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi class="t" mathvariant="normal">Accounts 30+ DPD (Aug-25, MOB 4)</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>3.0</mn><mi>%</mi><mo>×</mo><mn>400</mn><mo>=</mo><mn>0.03</mn><mo>×</mo><mn>400</mn><mo>=</mo><mi class="t" mathvariant="normal">12 accounts</mi></mtd></mtr></mtable></semantics></math></div>
+<p>Note that vintage tables always express delinquency rates as a percentage of the <em>original</em> accounts acquired (400), which ensures that a cohort’s early and late months remain directly comparable even if some accounts later close or pay off early.</p>
 </div></details>
+
 <h2 id="the-class-quiz-quick-answers">The class quiz, quick answers</h2>
 <div class="tw"><table>
 
